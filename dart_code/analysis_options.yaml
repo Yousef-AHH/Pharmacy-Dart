@@ -1,0 +1,21 @@
+include: package:lints/recommended.yaml
+
+analyzer:
+  # compile_errors/ holds two files that fail to compile ON PURPOSE (demos).
+  exclude:
+    - compile_errors/**
+  # Stricter than the defaults: no implicit dynamic casts, no raw generic
+  # types and no silently inferred `dynamic`. Part of the type-system deep-dive.
+  language:
+    strict-casts: true
+    strict-inference: true
+    strict-raw-types: true
+
+linter:
+  rules:
+    - prefer_final_locals
+    - prefer_final_fields
+    - always_declare_return_types
+    - avoid_dynamic_calls
+    - unawaited_futures
+    - prefer_const_constructors

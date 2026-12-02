@@ -1,0 +1,7 @@
+id,brandName,activeIngredient,strength,form,reorderLevel,lot,expiry,quantity,costPrice,supplier
+MED-023,Profinal,Ibuprofen,400 mg,tablet,20,PF-101,2027-09-30,100,0.08,Levant Drug Co.
+MED-023,Profinal,Ibuprofen,400 mg,tablet,20,PF-102,2028-01-31,60,0.08,Levant Drug Co.
+MED-024,Solpadeine,Paracetamol,500 mg,tablet,15,SO-11,2027-05-31,48,0.12,
+MED-003,Fevadol,Paracetamol,500 mg,tablet,30,F-061,2027-11-30,120,0.04,Cedar Pharma Distribution
+MED-025,Broken row,Nothing,1 mg,pill,5,X-1,2027-01-01,10,0.10,
+MED-026,Bad date,Nothing,1 mg,tablet,5,X-2,31/12/2027,10,0.10,

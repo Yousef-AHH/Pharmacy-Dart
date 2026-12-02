@@ -1,0 +1,5518 @@
+{
+  "version": 1,
+  "savedAt": "2026-12-02T16:13:37.619672",
+  "medicines": [
+    {
+      "id": "MED-001",
+      "brandName": "Panadol",
+      "activeIngredient": "Paracetamol",
+      "strength": "500 mg",
+      "form": "tablet",
+      "reorderLevel": 40,
+      "batches": [
+        {
+          "lot": "P-2311",
+          "expiry": "2026-12-14",
+          "quantity": 30,
+          "costPrice": 0.06,
+          "supplier": "Cedar Pharma Distribution",
+          "createdAt": "2026-11-11T00:00:00.000Z"
+        },
+        {
+          "lot": "P-2402",
+          "expiry": "2027-06-20",
+          "quantity": 120,
+          "costPrice": 0.06,
+          "supplier": "Cedar Pharma Distribution",
+          "createdAt": "2026-09-19T00:00:00.000Z"
+        }
+      ],
+      "createdAt": "2026-08-04T00:00:00.000Z",
+      "updatedAt": "2026-12-02T16:13:37.585737"
+    },
+    {
+      "id": "MED-002",
+      "brandName": "Doliprane",
+      "activeIngredient": "Paracetamol",
+      "strength": "500 mg",
+      "form": "tablet",
+      "reorderLevel": 30,
+      "batches": [
+        {
+          "lot": "D-118",
+          "expiry": "2026-11-12",
+          "quantity": 24,
+          "costPrice": 0.05,
+          "supplier": "Levant Drug Co.",
+          "createdAt": "2026-10-21T00:00:00.000Z"
+        },
+        {
+          "lot": "D-207",
+          "expiry": "2027-09-28",
+          "quantity": 90,
+          "costPrice": 0.05,
+          "supplier": "Levant Drug Co.",
+          "createdAt": "2026-10-27T00:00:00.000Z"
+        }
+      ],
+      "createdAt": "2026-08-04T00:00:00.000Z",
+      "updatedAt": "2026-12-02T16:13:37.586769"
+    },
+    {
+      "id": "MED-003",
+      "brandName": "Fevadol",
+      "activeIngredient": "Paracetamol",
+      "strength": "500 mg",
+      "form": "tablet",
+      "reorderLevel": 30,
+      "batches": [
+        {
+          "lot": "F-055",
+          "expiry": "2028-01-06",
+          "quantity": 60,
+          "costPrice": 0.04,
+          "createdAt": "2026-10-10T00:00:00.000Z"
+        }
+      ],
+      "createdAt": "2026-08-04T00:00:00.000Z",
+      "updatedAt": "2026-12-02T16:13:37.587070"
+    },
+    {
+      "id": "MED-004",
+      "brandName": "Panadol Baby",
+      "activeIngredient": "Paracetamol",
+      "strength": "120 mg/5 ml",
+      "form": "syrup",
+      "reorderLevel": 10,
+      "notes": "Keep refrigerated after opening",
+      "batches": [
+        {
+          "lot": "PB-031",
+          "expiry": "2026-12-27",
+          "quantity": 8,
+          "costPrice": 2.1,
+          "supplier": "Cedar Pharma Distribution",
+          "createdAt": "2026-10-31T00:00:00.000Z"
+        }
+      ],
+      "createdAt": "2026-08-04T00:00:00.000Z",
+      "updatedAt": "2026-12-02T16:13:37.587410"
+    },
+    {
+      "id": "MED-005",
+      "brandName": "Adol",
+      "activeIngredient": "Paracetamol",
+      "strength": "500 mg",
+      "form": "tablet",
+      "reorderLevel": 25,
+      "notes": "Supplier shortage",
+      "batches": [],
+      "createdAt": "2026-08-04T00:00:00.000Z"
+    },
+    {
+      "id": "MED-006",
+      "brandName": "Augmentin",
+      "activeIngredient": "Amoxicillin/Clavulanic acid",
+      "strength": "1 g",
+      "form": "tablet",
+      "reorderLevel": 15,
+      "batches": [
+        {
+          "lot": "AU-901",
+          "expiry": "2027-03-02",
+          "quantity": 40,
+          "costPrice": 0.85,
+          "supplier": "Beirut Medical Supply",
+          "createdAt": "2026-09-17T00:00:00.000Z"
+        }
+      ],
+      "createdAt": "2026-08-04T00:00:00.000Z",
+      "updatedAt": "2026-12-02T16:13:37.588508"
+    },
+    {
+      "id": "MED-007",
+      "brandName": "Amoxil",
+      "activeIngredient": "Amoxicillin",
+      "strength": "500 mg",
+      "form": "capsule",
+      "reorderLevel": 20,
+      "batches": [
+        {
+          "lot": "AM-012",
+          "expiry": "2026-11-27",
+          "quantity": 30,
+          "costPrice": 0.2,
+          "supplier": "Beirut Medical Supply",
+          "createdAt": "2026-10-14T00:00:00.000Z"
+        },
+        {
+          "lot": "AM-019",
+          "expiry": "2027-05-01",
+          "quantity": 14,
+          "costPrice": 0.2,
+          "supplier": "Beirut Medical Supply",
+          "createdAt": "2026-10-15T00:00:00.000Z"
+        }
+      ],
+      "createdAt": "2026-08-04T00:00:00.000Z",
+      "updatedAt": "2026-12-02T16:13:37.588933"
+    },
+    {
+      "id": "MED-008",
+      "brandName": "Brufen",
+      "activeIngredient": "Ibuprofen",
+      "strength": "400 mg",
+      "form": "tablet",
+      "reorderLevel": 30,
+      "batches": [
+        {
+          "lot": "BR-077",
+          "expiry": "2028-04-15",
+          "quantity": 150,
+          "costPrice": 0.09,
+          "supplier": "Levant Drug Co.",
+          "createdAt": "2026-10-09T00:00:00.000Z"
+        }
+      ],
+      "createdAt": "2026-08-04T00:00:00.000Z",
+      "updatedAt": "2026-12-02T16:13:37.590203"
+    },
+    {
+      "id": "MED-009",
+      "brandName": "Advil",
+      "activeIngredient": "Ibuprofen",
+      "strength": "200 mg",
+      "form": "tablet",
+      "reorderLevel": 20,
+      "batches": [
+        {
+          "lot": "AD-003",
+          "expiry": "2027-01-31",
+          "quantity": 45,
+          "costPrice": 0.12,
+          "supplier": "Cedar Pharma Distribution",
+          "createdAt": "2026-11-01T00:00:00.000Z"
+        }
+      ],
+      "createdAt": "2026-08-04T00:00:00.000Z",
+      "updatedAt": "2026-12-02T16:13:37.590584"
+    },
+    {
+      "id": "MED-010",
+      "brandName": "Nurofen for Children",
+      "activeIngredient": "Ibuprofen",
+      "strength": "100 mg/5 ml",
+      "form": "suspension",
+      "reorderLevel": 10,
+      "batches": [
+        {
+          "lot": "NU-008",
+          "expiry": "2026-12-30",
+          "quantity": 20,
+          "costPrice": 3.4,
+          "supplier": "Cedar Pharma Distribution",
+          "createdAt": "2026-10-30T00:00:00.000Z"
+        }
+      ],
+      "createdAt": "2026-08-04T00:00:00.000Z",
+      "updatedAt": "2026-12-02T16:13:37.590944"
+    },
+    {
+      "id": "MED-011",
+      "brandName": "Voltaren",
+      "activeIngredient": "Diclofenac",
+      "strength": "50 mg",
+      "form": "tablet",
+      "reorderLevel": 20,
+      "batches": [
+        {
+          "lot": "VO-041",
+          "expiry": "2027-12-02",
+          "quantity": 80,
+          "costPrice": 0.15,
+          "supplier": "Levant Drug Co.",
+          "createdAt": "2026-09-14T00:00:00.000Z"
+        }
+      ],
+      "createdAt": "2026-08-04T00:00:00.000Z",
+      "updatedAt": "2026-12-02T16:13:37.591298"
+    },
+    {
+      "id": "MED-012",
+      "brandName": "Glucophage",
+      "activeIngredient": "Metformin",
+      "strength": "850 mg",
+      "form": "tablet",
+      "reorderLevel": 50,
+      "notes": "Chronic patients",
+      "batches": [
+        {
+          "lot": "GL-005",
+          "expiry": "2027-07-30",
+          "quantity": 40,
+          "costPrice": 0.07,
+          "supplier": "Beirut Medical Supply",
+          "createdAt": "2026-10-12T00:00:00.000Z"
+        }
+      ],
+      "createdAt": "2026-08-04T00:00:00.000Z",
+      "updatedAt": "2026-12-02T16:13:37.593839"
+    },
+    {
+      "id": "MED-013",
+      "brandName": "Concor",
+      "activeIngredient": "Bisoprolol",
+      "strength": "5 mg",
+      "form": "tablet",
+      "reorderLevel": 30,
+      "batches": [
+        {
+          "lot": "CO-002",
+          "expiry": "2027-05-31",
+          "quantity": 75,
+          "costPrice": 0.18,
+          "supplier": "Beirut Medical Supply",
+          "createdAt": "2026-11-11T00:00:00.000Z"
+        }
+      ],
+      "createdAt": "2026-08-04T00:00:00.000Z",
+      "updatedAt": "2026-12-02T16:13:37.594213"
+    },
+    {
+      "id": "MED-014",
+      "brandName": "Lipitor",
+      "activeIngredient": "Atorvastatin",
+      "strength": "20 mg",
+      "form": "tablet",
+      "reorderLevel": 25,
+      "batches": [
+        {
+          "lot": "LI-009",
+          "expiry": "2026-10-23",
+          "quantity": 18,
+          "costPrice": 0.55,
+          "supplier": "Levant Drug Co.",
+          "createdAt": "2026-09-15T00:00:00.000Z"
+        },
+        {
+          "lot": "LI-010",
+          "expiry": "2028-01-26",
+          "quantity": 60,
+          "costPrice": 0.55,
+          "supplier": "Levant Drug Co.",
+          "createdAt": "2026-10-01T00:00:00.000Z"
+        }
+      ],
+      "createdAt": "2026-08-04T00:00:00.000Z",
+      "updatedAt": "2026-12-02T16:13:37.594602"
+    },
+    {
+      "id": "MED-015",
+      "brandName": "Crestor",
+      "activeIngredient": "Rosuvastatin",
+      "strength": "10 mg",
+      "form": "tablet",
+      "reorderLevel": 20,
+      "batches": [
+        {
+          "lot": "CR-004",
+          "expiry": "2027-10-08",
+          "quantity": 35,
+          "costPrice": 0.6,
+          "supplier": "Levant Drug Co.",
+          "createdAt": "2026-09-23T00:00:00.000Z"
+        }
+      ],
+      "createdAt": "2026-08-04T00:00:00.000Z",
+      "updatedAt": "2026-12-02T16:13:37.597876"
+    },
+    {
+      "id": "MED-016",
+      "brandName": "Nexium",
+      "activeIngredient": "Esomeprazole",
+      "strength": "40 mg",
+      "form": "tablet",
+      "reorderLevel": 20,
+      "batches": [
+        {
+          "lot": "NE-006",
+          "expiry": "2027-07-10",
+          "quantity": 50,
+          "costPrice": 0.45,
+          "supplier": "Cedar Pharma Distribution",
+          "createdAt": "2026-10-22T00:00:00.000Z"
+        }
+      ],
+      "createdAt": "2026-08-04T00:00:00.000Z",
+      "updatedAt": "2026-12-02T16:13:37.597953"
+    },
+    {
+      "id": "MED-017",
+      "brandName": "Losec",
+      "activeIngredient": "Omeprazole",
+      "strength": "20 mg",
+      "form": "capsule",
+      "reorderLevel": 20,
+      "batches": [
+        {
+          "lot": "LO-002",
+          "expiry": "2026-12-09",
+          "quantity": 25,
+          "costPrice": 0.3,
+          "supplier": "Cedar Pharma Distribution",
+          "createdAt": "2026-09-24T00:00:00.000Z"
+        }
+      ],
+      "createdAt": "2026-08-04T00:00:00.000Z",
+      "updatedAt": "2026-12-02T16:13:37.598024"
+    },
+    {
+      "id": "MED-018",
+      "brandName": "Zyrtec",
+      "activeIngredient": "Cetirizine",
+      "strength": "10 mg",
+      "form": "tablet",
+      "reorderLevel": 15,
+      "batches": [
+        {
+          "lot": "ZY-001",
+          "expiry": "2027-10-28",
+          "quantity": 40,
+          "costPrice": 0.14,
+          "supplier": "Beirut Medical Supply",
+          "createdAt": "2026-10-22T00:00:00.000Z"
+        }
+      ],
+      "createdAt": "2026-08-04T00:00:00.000Z",
+      "updatedAt": "2026-12-02T16:13:37.598086"
+    },
+    {
+      "id": "MED-019",
+      "brandName": "Claritine",
+      "activeIngredient": "Loratadine",
+      "strength": "10 mg",
+      "form": "tablet",
+      "reorderLevel": 15,
+      "batches": [
+        {
+          "lot": "CL-003",
+          "expiry": "2027-08-29",
+          "quantity": 10,
+          "costPrice": 0.16,
+          "supplier": "Beirut Medical Supply",
+          "createdAt": "2026-09-30T00:00:00.000Z"
+        }
+      ],
+      "createdAt": "2026-08-04T00:00:00.000Z",
+      "updatedAt": "2026-12-02T16:13:37.598144"
+    },
+    {
+      "id": "MED-020",
+      "brandName": "Ventolin",
+      "activeIngredient": "Salbutamol",
+      "strength": "100 mcg",
+      "form": "inhaler",
+      "reorderLevel": 10,
+      "batches": [
+        {
+          "lot": "VE-007",
+          "expiry": "2027-05-01",
+          "quantity": 12,
+          "costPrice": 3.9,
+          "supplier": "Levant Drug Co.",
+          "createdAt": "2026-10-13T00:00:00.000Z"
+        }
+      ],
+      "createdAt": "2026-08-04T00:00:00.000Z",
+      "updatedAt": "2026-12-02T16:13:37.598553"
+    },
+    {
+      "id": "MED-021",
+      "brandName": "Zithromax",
+      "activeIngredient": "Azithromycin",
+      "strength": "250 mg",
+      "form": "capsule",
+      "reorderLevel": 10,
+      "batches": [
+        {
+          "lot": "ZI-002",
+          "expiry": "2027-01-16",
+          "quantity": 16,
+          "costPrice": 1.1,
+          "supplier": "Beirut Medical Supply",
+          "createdAt": "2026-09-14T00:00:00.000Z"
+        }
+      ],
+      "createdAt": "2026-08-04T00:00:00.000Z",
+      "updatedAt": "2026-12-02T16:13:37.598615"
+    },
+    {
+      "id": "MED-022",
+      "brandName": "Flagyl",
+      "activeIngredient": "Metronidazole",
+      "strength": "500 mg",
+      "form": "tablet",
+      "reorderLevel": 10,
+      "batches": [
+        {
+          "lot": "FL-005",
+          "expiry": "2028-04-15",
+          "quantity": 30,
+          "costPrice": 0.08,
+          "createdAt": "2026-10-28T00:00:00.000Z"
+        }
+      ],
+      "createdAt": "2026-08-04T00:00:00.000Z",
+      "updatedAt": "2026-12-02T16:13:37.598661"
+    }
+  ],
+  "transactions": [
+    {
+      "medicineId": "MED-021",
+      "type": "restock",
+      "quantity": 16,
+      "allocations": [
+        {
+          "lot": "ZI-002",
+          "quantity": 16
+        }
+      ],
+      "value": 17.6,
+      "timestamp": "2026-09-14T00:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-011",
+      "type": "restock",
+      "quantity": 80,
+      "allocations": [
+        {
+          "lot": "VO-041",
+          "quantity": 80
+        }
+      ],
+      "value": 12.0,
+      "timestamp": "2026-09-14T00:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-014",
+      "type": "restock",
+      "quantity": 18,
+      "allocations": [
+        {
+          "lot": "LI-009",
+          "quantity": 18
+        }
+      ],
+      "value": 9.9,
+      "timestamp": "2026-09-15T00:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-006",
+      "type": "restock",
+      "quantity": 40,
+      "allocations": [
+        {
+          "lot": "AU-901",
+          "quantity": 40
+        }
+      ],
+      "value": 34.0,
+      "timestamp": "2026-09-17T00:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-001",
+      "type": "restock",
+      "quantity": 120,
+      "allocations": [
+        {
+          "lot": "P-2402",
+          "quantity": 120
+        }
+      ],
+      "value": 7.199999999999999,
+      "timestamp": "2026-09-19T00:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-015",
+      "type": "restock",
+      "quantity": 35,
+      "allocations": [
+        {
+          "lot": "CR-004",
+          "quantity": 35
+        }
+      ],
+      "value": 21.0,
+      "timestamp": "2026-09-23T00:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-017",
+      "type": "restock",
+      "quantity": 25,
+      "allocations": [
+        {
+          "lot": "LO-002",
+          "quantity": 25
+        }
+      ],
+      "value": 7.5,
+      "timestamp": "2026-09-24T00:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-019",
+      "type": "restock",
+      "quantity": 10,
+      "allocations": [
+        {
+          "lot": "CL-003",
+          "quantity": 10
+        }
+      ],
+      "value": 1.6,
+      "timestamp": "2026-09-30T00:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-014",
+      "type": "restock",
+      "quantity": 60,
+      "allocations": [
+        {
+          "lot": "LI-010",
+          "quantity": 60
+        }
+      ],
+      "value": 33.0,
+      "timestamp": "2026-10-01T00:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-008",
+      "type": "restock",
+      "quantity": 150,
+      "allocations": [
+        {
+          "lot": "BR-077",
+          "quantity": 150
+        }
+      ],
+      "value": 13.5,
+      "timestamp": "2026-10-09T00:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-003",
+      "type": "restock",
+      "quantity": 60,
+      "allocations": [
+        {
+          "lot": "F-055",
+          "quantity": 60
+        }
+      ],
+      "value": 2.4,
+      "timestamp": "2026-10-10T00:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-012",
+      "type": "restock",
+      "quantity": 40,
+      "allocations": [
+        {
+          "lot": "GL-005",
+          "quantity": 40
+        }
+      ],
+      "value": 2.8000000000000003,
+      "timestamp": "2026-10-12T00:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-020",
+      "type": "restock",
+      "quantity": 12,
+      "allocations": [
+        {
+          "lot": "VE-007",
+          "quantity": 12
+        }
+      ],
+      "value": 46.8,
+      "timestamp": "2026-10-13T00:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-007",
+      "type": "restock",
+      "quantity": 30,
+      "allocations": [
+        {
+          "lot": "AM-012",
+          "quantity": 30
+        }
+      ],
+      "value": 6.0,
+      "timestamp": "2026-10-14T00:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-007",
+      "type": "restock",
+      "quantity": 14,
+      "allocations": [
+        {
+          "lot": "AM-019",
+          "quantity": 14
+        }
+      ],
+      "value": 2.8000000000000003,
+      "timestamp": "2026-10-15T00:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-010",
+      "type": "dispense",
+      "quantity": 1,
+      "timestamp": "2026-10-18T09:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-002",
+      "type": "dispense",
+      "quantity": 5,
+      "timestamp": "2026-10-18T09:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-019",
+      "type": "dispense",
+      "quantity": 2,
+      "timestamp": "2026-10-18T09:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-014",
+      "type": "dispense",
+      "quantity": 2,
+      "timestamp": "2026-10-18T09:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-003",
+      "type": "dispense",
+      "quantity": 3,
+      "timestamp": "2026-10-18T10:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-018",
+      "type": "dispense",
+      "quantity": 1,
+      "timestamp": "2026-10-18T10:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-015",
+      "type": "dispense",
+      "quantity": 2,
+      "timestamp": "2026-10-18T11:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-013",
+      "type": "dispense",
+      "quantity": 3,
+      "timestamp": "2026-10-18T13:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-005",
+      "type": "dispense",
+      "quantity": 4,
+      "timestamp": "2026-10-18T14:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-007",
+      "type": "dispense",
+      "quantity": 2,
+      "timestamp": "2026-10-18T15:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-001",
+      "type": "dispense",
+      "quantity": 9,
+      "timestamp": "2026-10-18T15:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-009",
+      "type": "dispense",
+      "quantity": 2,
+      "timestamp": "2026-10-18T15:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-020",
+      "type": "dispense",
+      "quantity": 2,
+      "timestamp": "2026-10-18T15:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-008",
+      "type": "dispense",
+      "quantity": 4,
+      "timestamp": "2026-10-18T16:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-006",
+      "type": "dispense",
+      "quantity": 2,
+      "timestamp": "2026-10-18T16:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-012",
+      "type": "dispense",
+      "quantity": 4,
+      "timestamp": "2026-10-18T16:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-011",
+      "type": "dispense",
+      "quantity": 2,
+      "timestamp": "2026-10-18T17:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-021",
+      "type": "dispense",
+      "quantity": 2,
+      "timestamp": "2026-10-18T17:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-017",
+      "type": "dispense",
+      "quantity": 3,
+      "timestamp": "2026-10-18T17:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-007",
+      "type": "dispense",
+      "quantity": 2,
+      "timestamp": "2026-10-19T10:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-019",
+      "type": "dispense",
+      "quantity": 1,
+      "timestamp": "2026-10-19T10:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-008",
+      "type": "dispense",
+      "quantity": 3,
+      "timestamp": "2026-10-19T11:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-009",
+      "type": "dispense",
+      "quantity": 2,
+      "timestamp": "2026-10-19T12:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-010",
+      "type": "dispense",
+      "quantity": 1,
+      "timestamp": "2026-10-19T12:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-013",
+      "type": "dispense",
+      "quantity": 3,
+      "timestamp": "2026-10-19T13:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-002",
+      "type": "dispense",
+      "quantity": 3,
+      "timestamp": "2026-10-19T14:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-011",
+      "type": "dispense",
+      "quantity": 1,
+      "timestamp": "2026-10-19T14:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-014",
+      "type": "dispense",
+      "quantity": 1,
+      "timestamp": "2026-10-19T15:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-001",
+      "type": "dispense",
+      "quantity": 9,
+      "timestamp": "2026-10-19T15:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-003",
+      "type": "dispense",
+      "quantity": 3,
+      "timestamp": "2026-10-19T15:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-017",
+      "type": "dispense",
+      "quantity": 1,
+      "timestamp": "2026-10-19T15:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-006",
+      "type": "dispense",
+      "quantity": 2,
+      "timestamp": "2026-10-19T16:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-020",
+      "type": "dispense",
+      "quantity": 2,
+      "timestamp": "2026-10-19T16:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-012",
+      "type": "dispense",
+      "quantity": 4,
+      "timestamp": "2026-10-19T17:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-016",
+      "type": "dispense",
+      "quantity": 1,
+      "timestamp": "2026-10-19T17:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-005",
+      "type": "dispense",
+      "quantity": 3,
+      "timestamp": "2026-10-19T18:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-007",
+      "type": "dispense",
+      "quantity": 3,
+      "timestamp": "2026-10-20T09:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-005",
+      "type": "dispense",
+      "quantity": 3,
+      "timestamp": "2026-10-20T09:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-014",
+      "type": "dispense",
+      "quantity": 1,
+      "timestamp": "2026-10-20T09:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-011",
+      "type": "dispense",
+      "quantity": 3,
+      "timestamp": "2026-10-20T11:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-009",
+      "type": "dispense",
+      "quantity": 1,
+      "timestamp": "2026-10-20T11:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-021",
+      "type": "dispense",
+      "quantity": 1,
+      "timestamp": "2026-10-20T12:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-002",
+      "type": "dispense",
+      "quantity": 5,
+      "timestamp": "2026-10-20T13:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-019",
+      "type": "dispense",
+      "quantity": 1,
+      "timestamp": "2026-10-20T13:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-001",
+      "type": "dispense",
+      "quantity": 9,
+      "timestamp": "2026-10-20T13:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-012",
+      "type": "dispense",
+      "quantity": 4,
+      "timestamp": "2026-10-20T13:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-013",
+      "type": "dispense",
+      "quantity": 2,
+      "timestamp": "2026-10-20T14:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-008",
+      "type": "dispense",
+      "quantity": 3,
+      "timestamp": "2026-10-20T15:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-003",
+      "type": "dispense",
+      "quantity": 3,
+      "timestamp": "2026-10-20T16:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-018",
+      "type": "dispense",
+      "quantity": 1,
+      "timestamp": "2026-10-20T17:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-006",
+      "type": "dispense",
+      "quantity": 2,
+      "timestamp": "2026-10-20T18:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-004",
+      "type": "dispense",
+      "quantity": 2,
+      "timestamp": "2026-10-20T18:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-002",
+      "type": "restock",
+      "quantity": 24,
+      "allocations": [
+        {
+          "lot": "D-118",
+          "quantity": 24
+        }
+      ],
+      "value": 1.2000000000000002,
+      "timestamp": "2026-10-21T00:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-001",
+      "type": "dispense",
+      "quantity": 9,
+      "timestamp": "2026-10-21T09:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-021",
+      "type": "dispense",
+      "quantity": 1,
+      "timestamp": "2026-10-21T09:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-005",
+      "type": "dispense",
+      "quantity": 4,
+      "timestamp": "2026-10-21T09:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-018",
+      "type": "dispense",
+      "quantity": 2,
+      "timestamp": "2026-10-21T10:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-004",
+      "type": "dispense",
+      "quantity": 2,
+      "timestamp": "2026-10-21T11:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-003",
+      "type": "dispense",
+      "quantity": 3,
+      "timestamp": "2026-10-21T12:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-012",
+      "type": "dispense",
+      "quantity": 5,
+      "timestamp": "2026-10-21T12:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-008",
+      "type": "dispense",
+      "quantity": 5,
+      "timestamp": "2026-10-21T12:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-009",
+      "type": "dispense",
+      "quantity": 1,
+      "timestamp": "2026-10-21T13:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-002",
+      "type": "dispense",
+      "quantity": 5,
+      "timestamp": "2026-10-21T14:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-010",
+      "type": "dispense",
+      "quantity": 2,
+      "timestamp": "2026-10-21T14:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-011",
+      "type": "dispense",
+      "quantity": 2,
+      "timestamp": "2026-10-21T15:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-014",
+      "type": "dispense",
+      "quantity": 1,
+      "timestamp": "2026-10-21T15:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-013",
+      "type": "dispense",
+      "quantity": 2,
+      "timestamp": "2026-10-21T15:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-015",
+      "type": "dispense",
+      "quantity": 1,
+      "timestamp": "2026-10-21T16:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-007",
+      "type": "dispense",
+      "quantity": 3,
+      "timestamp": "2026-10-21T16:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-006",
+      "type": "dispense",
+      "quantity": 3,
+      "timestamp": "2026-10-21T17:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-019",
+      "type": "dispense",
+      "quantity": 1,
+      "timestamp": "2026-10-21T17:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-018",
+      "type": "restock",
+      "quantity": 40,
+      "allocations": [
+        {
+          "lot": "ZY-001",
+          "quantity": 40
+        }
+      ],
+      "value": 5.6000000000000005,
+      "timestamp": "2026-10-22T00:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-016",
+      "type": "restock",
+      "quantity": 50,
+      "allocations": [
+        {
+          "lot": "NE-006",
+          "quantity": 50
+        }
+      ],
+      "value": 22.5,
+      "timestamp": "2026-10-22T00:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-011",
+      "type": "dispense",
+      "quantity": 2,
+      "timestamp": "2026-10-22T09:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-010",
+      "type": "dispense",
+      "quantity": 1,
+      "timestamp": "2026-10-22T09:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-007",
+      "type": "dispense",
+      "quantity": 2,
+      "timestamp": "2026-10-22T10:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-018",
+      "type": "dispense",
+      "quantity": 2,
+      "timestamp": "2026-10-22T10:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-015",
+      "type": "dispense",
+      "quantity": 2,
+      "timestamp": "2026-10-22T10:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-006",
+      "type": "dispense",
+      "quantity": 1,
+      "timestamp": "2026-10-22T11:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-022",
+      "type": "dispense",
+      "quantity": 1,
+      "timestamp": "2026-10-22T11:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-013",
+      "type": "dispense",
+      "quantity": 3,
+      "timestamp": "2026-10-22T12:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-002",
+      "type": "dispense",
+      "quantity": 5,
+      "timestamp": "2026-10-22T12:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-021",
+      "type": "dispense",
+      "quantity": 1,
+      "timestamp": "2026-10-22T12:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-019",
+      "type": "dispense",
+      "quantity": 1,
+      "timestamp": "2026-10-22T12:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-014",
+      "type": "dispense",
+      "quantity": 1,
+      "timestamp": "2026-10-22T13:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-009",
+      "type": "dispense",
+      "quantity": 3,
+      "timestamp": "2026-10-22T14:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-017",
+      "type": "dispense",
+      "quantity": 1,
+      "timestamp": "2026-10-22T16:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-012",
+      "type": "dispense",
+      "quantity": 6,
+      "timestamp": "2026-10-22T16:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-003",
+      "type": "dispense",
+      "quantity": 3,
+      "timestamp": "2026-10-22T16:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-008",
+      "type": "dispense",
+      "quantity": 4,
+      "timestamp": "2026-10-22T17:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-005",
+      "type": "dispense",
+      "quantity": 3,
+      "timestamp": "2026-10-22T17:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-016",
+      "type": "dispense",
+      "quantity": 2,
+      "timestamp": "2026-10-22T17:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-004",
+      "type": "dispense",
+      "quantity": 2,
+      "timestamp": "2026-10-22T18:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-001",
+      "type": "dispense",
+      "quantity": 9,
+      "timestamp": "2026-10-22T18:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-008",
+      "type": "dispense",
+      "quantity": 5,
+      "timestamp": "2026-10-23T09:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-005",
+      "type": "dispense",
+      "quantity": 5,
+      "timestamp": "2026-10-23T09:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-009",
+      "type": "dispense",
+      "quantity": 3,
+      "timestamp": "2026-10-23T09:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-007",
+      "type": "dispense",
+      "quantity": 3,
+      "timestamp": "2026-10-23T11:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-014",
+      "type": "dispense",
+      "quantity": 1,
+      "timestamp": "2026-10-23T11:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-013",
+      "type": "dispense",
+      "quantity": 2,
+      "timestamp": "2026-10-23T11:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-010",
+      "type": "dispense",
+      "quantity": 1,
+      "timestamp": "2026-10-23T12:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-017",
+      "type": "dispense",
+      "quantity": 1,
+      "timestamp": "2026-10-23T12:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-020",
+      "type": "dispense",
+      "quantity": 2,
+      "timestamp": "2026-10-23T12:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-012",
+      "type": "dispense",
+      "quantity": 3,
+      "timestamp": "2026-10-23T13:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-004",
+      "type": "dispense",
+      "quantity": 2,
+      "timestamp": "2026-10-23T14:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-003",
+      "type": "dispense",
+      "quantity": 3,
+      "timestamp": "2026-10-23T14:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-002",
+      "type": "dispense",
+      "quantity": 4,
+      "timestamp": "2026-10-23T14:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-001",
+      "type": "dispense",
+      "quantity": 9,
+      "timestamp": "2026-10-23T14:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-021",
+      "type": "dispense",
+      "quantity": 1,
+      "timestamp": "2026-10-23T15:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-019",
+      "type": "dispense",
+      "quantity": 1,
+      "timestamp": "2026-10-23T16:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-011",
+      "type": "dispense",
+      "quantity": 2,
+      "timestamp": "2026-10-23T17:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-018",
+      "type": "dispense",
+      "quantity": 1,
+      "timestamp": "2026-10-23T17:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-006",
+      "type": "dispense",
+      "quantity": 3,
+      "timestamp": "2026-10-23T18:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-011",
+      "type": "dispense",
+      "quantity": 2,
+      "timestamp": "2026-10-24T09:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-003",
+      "type": "dispense",
+      "quantity": 3,
+      "timestamp": "2026-10-24T09:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-012",
+      "type": "dispense",
+      "quantity": 3,
+      "timestamp": "2026-10-24T09:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-020",
+      "type": "dispense",
+      "quantity": 1,
+      "timestamp": "2026-10-24T11:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-001",
+      "type": "dispense",
+      "quantity": 9,
+      "timestamp": "2026-10-24T11:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-016",
+      "type": "dispense",
+      "quantity": 3,
+      "timestamp": "2026-10-24T12:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-015",
+      "type": "dispense",
+      "quantity": 2,
+      "timestamp": "2026-10-24T12:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-014",
+      "type": "dispense",
+      "quantity": 1,
+      "timestamp": "2026-10-24T12:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-019",
+      "type": "dispense",
+      "quantity": 2,
+      "timestamp": "2026-10-24T12:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-013",
+      "type": "dispense",
+      "quantity": 3,
+      "timestamp": "2026-10-24T13:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-017",
+      "type": "dispense",
+      "quantity": 1,
+      "timestamp": "2026-10-24T14:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-004",
+      "type": "dispense",
+      "quantity": 2,
+      "timestamp": "2026-10-24T14:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-007",
+      "type": "dispense",
+      "quantity": 2,
+      "timestamp": "2026-10-24T14:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-002",
+      "type": "dispense",
+      "quantity": 4,
+      "timestamp": "2026-10-24T14:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-006",
+      "type": "dispense",
+      "quantity": 2,
+      "timestamp": "2026-10-24T14:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-005",
+      "type": "dispense",
+      "quantity": 3,
+      "timestamp": "2026-10-24T14:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-009",
+      "type": "dispense",
+      "quantity": 2,
+      "timestamp": "2026-10-24T15:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-018",
+      "type": "dispense",
+      "quantity": 1,
+      "timestamp": "2026-10-24T18:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-008",
+      "type": "dispense",
+      "quantity": 3,
+      "timestamp": "2026-10-24T18:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-001",
+      "type": "dispense",
+      "quantity": 9,
+      "timestamp": "2026-10-25T09:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-006",
+      "type": "dispense",
+      "quantity": 1,
+      "timestamp": "2026-10-25T09:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-022",
+      "type": "dispense",
+      "quantity": 1,
+      "timestamp": "2026-10-25T09:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-020",
+      "type": "dispense",
+      "quantity": 1,
+      "timestamp": "2026-10-25T10:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-015",
+      "type": "dispense",
+      "quantity": 1,
+      "timestamp": "2026-10-25T10:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-018",
+      "type": "dispense",
+      "quantity": 1,
+      "timestamp": "2026-10-25T10:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-012",
+      "type": "dispense",
+      "quantity": 3,
+      "timestamp": "2026-10-25T11:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-019",
+      "type": "dispense",
+      "quantity": 1,
+      "timestamp": "2026-10-25T11:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-016",
+      "type": "dispense",
+      "quantity": 2,
+      "timestamp": "2026-10-25T11:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-003",
+      "type": "dispense",
+      "quantity": 3,
+      "timestamp": "2026-10-25T11:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-004",
+      "type": "dispense",
+      "quantity": 2,
+      "timestamp": "2026-10-25T13:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-009",
+      "type": "dispense",
+      "quantity": 2,
+      "timestamp": "2026-10-25T13:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-014",
+      "type": "dispense",
+      "quantity": 3,
+      "timestamp": "2026-10-25T13:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-007",
+      "type": "dispense",
+      "quantity": 2,
+      "timestamp": "2026-10-25T14:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-002",
+      "type": "dispense",
+      "quantity": 5,
+      "timestamp": "2026-10-25T15:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-005",
+      "type": "dispense",
+      "quantity": 4,
+      "timestamp": "2026-10-25T16:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-011",
+      "type": "dispense",
+      "quantity": 1,
+      "timestamp": "2026-10-25T16:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-008",
+      "type": "dispense",
+      "quantity": 3,
+      "timestamp": "2026-10-25T17:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-013",
+      "type": "dispense",
+      "quantity": 2,
+      "timestamp": "2026-10-25T18:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-010",
+      "type": "dispense",
+      "quantity": 3,
+      "timestamp": "2026-10-26T09:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-017",
+      "type": "dispense",
+      "quantity": 1,
+      "timestamp": "2026-10-26T09:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-012",
+      "type": "dispense",
+      "quantity": 3,
+      "timestamp": "2026-10-26T09:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-004",
+      "type": "dispense",
+      "quantity": 1,
+      "timestamp": "2026-10-26T09:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-008",
+      "type": "dispense",
+      "quantity": 4,
+      "timestamp": "2026-10-26T10:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-021",
+      "type": "dispense",
+      "quantity": 1,
+      "timestamp": "2026-10-26T11:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-006",
+      "type": "dispense",
+      "quantity": 3,
+      "timestamp": "2026-10-26T11:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-015",
+      "type": "dispense",
+      "quantity": 1,
+      "timestamp": "2026-10-26T11:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-018",
+      "type": "dispense",
+      "quantity": 2,
+      "timestamp": "2026-10-26T13:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-011",
+      "type": "dispense",
+      "quantity": 3,
+      "timestamp": "2026-10-26T13:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-009",
+      "type": "dispense",
+      "quantity": 3,
+      "timestamp": "2026-10-26T14:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-007",
+      "type": "dispense",
+      "quantity": 2,
+      "timestamp": "2026-10-26T14:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-003",
+      "type": "dispense",
+      "quantity": 3,
+      "timestamp": "2026-10-26T14:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-016",
+      "type": "dispense",
+      "quantity": 1,
+      "timestamp": "2026-10-26T15:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-005",
+      "type": "dispense",
+      "quantity": 3,
+      "timestamp": "2026-10-26T15:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-002",
+      "type": "dispense",
+      "quantity": 4,
+      "timestamp": "2026-10-26T16:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-013",
+      "type": "dispense",
+      "quantity": 2,
+      "timestamp": "2026-10-26T16:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-019",
+      "type": "dispense",
+      "quantity": 1,
+      "timestamp": "2026-10-26T17:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-014",
+      "type": "dispense",
+      "quantity": 2,
+      "timestamp": "2026-10-26T18:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-001",
+      "type": "dispense",
+      "quantity": 9,
+      "timestamp": "2026-10-26T18:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-002",
+      "type": "restock",
+      "quantity": 90,
+      "allocations": [
+        {
+          "lot": "D-207",
+          "quantity": 90
+        }
+      ],
+      "value": 4.5,
+      "timestamp": "2026-10-27T00:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-012",
+      "type": "dispense",
+      "quantity": 5,
+      "timestamp": "2026-10-27T09:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-007",
+      "type": "dispense",
+      "quantity": 3,
+      "timestamp": "2026-10-27T10:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-002",
+      "type": "dispense",
+      "quantity": 3,
+      "timestamp": "2026-10-27T11:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-011",
+      "type": "dispense",
+      "quantity": 1,
+      "timestamp": "2026-10-27T11:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-004",
+      "type": "dispense",
+      "quantity": 1,
+      "timestamp": "2026-10-27T12:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-016",
+      "type": "dispense",
+      "quantity": 1,
+      "timestamp": "2026-10-27T12:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-013",
+      "type": "dispense",
+      "quantity": 2,
+      "timestamp": "2026-10-27T12:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-001",
+      "type": "dispense",
+      "quantity": 9,
+      "timestamp": "2026-10-27T13:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-017",
+      "type": "dispense",
+      "quantity": 1,
+      "timestamp": "2026-10-27T14:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-005",
+      "type": "dispense",
+      "quantity": 5,
+      "timestamp": "2026-10-27T14:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-009",
+      "type": "dispense",
+      "quantity": 2,
+      "timestamp": "2026-10-27T15:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-006",
+      "type": "dispense",
+      "quantity": 1,
+      "timestamp": "2026-10-27T15:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-020",
+      "type": "dispense",
+      "quantity": 1,
+      "timestamp": "2026-10-27T16:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-003",
+      "type": "dispense",
+      "quantity": 3,
+      "timestamp": "2026-10-27T17:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-014",
+      "type": "dispense",
+      "quantity": 1,
+      "timestamp": "2026-10-27T18:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-008",
+      "type": "dispense",
+      "quantity": 4,
+      "timestamp": "2026-10-27T18:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-022",
+      "type": "restock",
+      "quantity": 30,
+      "allocations": [
+        {
+          "lot": "FL-005",
+          "quantity": 30
+        }
+      ],
+      "value": 2.4,
+      "timestamp": "2026-10-28T00:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-002",
+      "type": "dispense",
+      "quantity": 3,
+      "timestamp": "2026-10-28T09:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-010",
+      "type": "dispense",
+      "quantity": 1,
+      "timestamp": "2026-10-28T10:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-001",
+      "type": "dispense",
+      "quantity": 9,
+      "timestamp": "2026-10-28T11:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-016",
+      "type": "dispense",
+      "quantity": 1,
+      "timestamp": "2026-10-28T11:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-012",
+      "type": "dispense",
+      "quantity": 5,
+      "timestamp": "2026-10-28T12:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-013",
+      "type": "dispense",
+      "quantity": 2,
+      "timestamp": "2026-10-28T12:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-017",
+      "type": "dispense",
+      "quantity": 2,
+      "timestamp": "2026-10-28T12:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-011",
+      "type": "dispense",
+      "quantity": 2,
+      "timestamp": "2026-10-28T12:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-005",
+      "type": "dispense",
+      "quantity": 5,
+      "timestamp": "2026-10-28T12:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-006",
+      "type": "dispense",
+      "quantity": 2,
+      "timestamp": "2026-10-28T13:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-004",
+      "type": "dispense",
+      "quantity": 2,
+      "timestamp": "2026-10-28T14:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-007",
+      "type": "dispense",
+      "quantity": 1,
+      "timestamp": "2026-10-28T15:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-021",
+      "type": "dispense",
+      "quantity": 1,
+      "timestamp": "2026-10-28T16:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-014",
+      "type": "dispense",
+      "quantity": 1,
+      "timestamp": "2026-10-28T16:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-008",
+      "type": "dispense",
+      "quantity": 4,
+      "timestamp": "2026-10-28T17:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-018",
+      "type": "dispense",
+      "quantity": 1,
+      "timestamp": "2026-10-28T17:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-003",
+      "type": "dispense",
+      "quantity": 3,
+      "timestamp": "2026-10-28T18:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-009",
+      "type": "dispense",
+      "quantity": 1,
+      "timestamp": "2026-10-28T18:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-003",
+      "type": "dispense",
+      "quantity": 3,
+      "timestamp": "2026-10-29T10:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-006",
+      "type": "dispense",
+      "quantity": 2,
+      "timestamp": "2026-10-29T10:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-008",
+      "type": "dispense",
+      "quantity": 4,
+      "timestamp": "2026-10-29T12:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-019",
+      "type": "dispense",
+      "quantity": 1,
+      "timestamp": "2026-10-29T13:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-012",
+      "type": "dispense",
+      "quantity": 3,
+      "timestamp": "2026-10-29T13:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-005",
+      "type": "dispense",
+      "quantity": 3,
+      "timestamp": "2026-10-29T13:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-018",
+      "type": "dispense",
+      "quantity": 1,
+      "timestamp": "2026-10-29T13:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-002",
+      "type": "dispense",
+      "quantity": 4,
+      "timestamp": "2026-10-29T14:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-013",
+      "type": "dispense",
+      "quantity": 1,
+      "timestamp": "2026-10-29T14:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-007",
+      "type": "dispense",
+      "quantity": 2,
+      "timestamp": "2026-10-29T14:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-009",
+      "type": "dispense",
+      "quantity": 3,
+      "timestamp": "2026-10-29T16:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-004",
+      "type": "dispense",
+      "quantity": 1,
+      "timestamp": "2026-10-29T17:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-020",
+      "type": "dispense",
+      "quantity": 1,
+      "timestamp": "2026-10-29T17:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-010",
+      "type": "dispense",
+      "quantity": 1,
+      "timestamp": "2026-10-29T17:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-001",
+      "type": "dispense",
+      "quantity": 9,
+      "timestamp": "2026-10-29T18:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-010",
+      "type": "restock",
+      "quantity": 20,
+      "allocations": [
+        {
+          "lot": "NU-008",
+          "quantity": 20
+        }
+      ],
+      "value": 68.0,
+      "timestamp": "2026-10-30T00:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-016",
+      "type": "dispense",
+      "quantity": 3,
+      "timestamp": "2026-10-30T09:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-001",
+      "type": "dispense",
+      "quantity": 9,
+      "timestamp": "2026-10-30T12:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-014",
+      "type": "dispense",
+      "quantity": 2,
+      "timestamp": "2026-10-30T12:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-012",
+      "type": "dispense",
+      "quantity": 4,
+      "timestamp": "2026-10-30T13:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-007",
+      "type": "dispense",
+      "quantity": 2,
+      "timestamp": "2026-10-30T14:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-005",
+      "type": "dispense",
+      "quantity": 4,
+      "timestamp": "2026-10-30T14:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-017",
+      "type": "dispense",
+      "quantity": 2,
+      "timestamp": "2026-10-30T15:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-013",
+      "type": "dispense",
+      "quantity": 2,
+      "timestamp": "2026-10-30T15:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-008",
+      "type": "dispense",
+      "quantity": 3,
+      "timestamp": "2026-10-30T16:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-011",
+      "type": "dispense",
+      "quantity": 1,
+      "timestamp": "2026-10-30T16:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-019",
+      "type": "dispense",
+      "quantity": 2,
+      "timestamp": "2026-10-30T16:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-002",
+      "type": "dispense",
+      "quantity": 5,
+      "timestamp": "2026-10-30T16:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-003",
+      "type": "dispense",
+      "quantity": 3,
+      "timestamp": "2026-10-30T16:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-018",
+      "type": "dispense",
+      "quantity": 1,
+      "timestamp": "2026-10-30T16:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-006",
+      "type": "dispense",
+      "quantity": 1,
+      "timestamp": "2026-10-30T17:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-009",
+      "type": "dispense",
+      "quantity": 3,
+      "timestamp": "2026-10-30T18:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-004",
+      "type": "restock",
+      "quantity": 8,
+      "allocations": [
+        {
+          "lot": "PB-031",
+          "quantity": 8
+        }
+      ],
+      "value": 16.8,
+      "timestamp": "2026-10-31T00:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-016",
+      "type": "dispense",
+      "quantity": 1,
+      "timestamp": "2026-10-31T09:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-017",
+      "type": "dispense",
+      "quantity": 2,
+      "timestamp": "2026-10-31T09:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-011",
+      "type": "dispense",
+      "quantity": 1,
+      "timestamp": "2026-10-31T09:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-013",
+      "type": "dispense",
+      "quantity": 2,
+      "timestamp": "2026-10-31T10:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-006",
+      "type": "dispense",
+      "quantity": 2,
+      "timestamp": "2026-10-31T10:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-019",
+      "type": "dispense",
+      "quantity": 2,
+      "timestamp": "2026-10-31T13:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-002",
+      "type": "dispense",
+      "quantity": 6,
+      "timestamp": "2026-10-31T13:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-008",
+      "type": "dispense",
+      "quantity": 4,
+      "timestamp": "2026-10-31T13:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-015",
+      "type": "dispense",
+      "quantity": 1,
+      "timestamp": "2026-10-31T13:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-012",
+      "type": "dispense",
+      "quantity": 3,
+      "timestamp": "2026-10-31T13:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-001",
+      "type": "dispense",
+      "quantity": 9,
+      "timestamp": "2026-10-31T14:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-003",
+      "type": "dispense",
+      "quantity": 3,
+      "timestamp": "2026-10-31T16:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-005",
+      "type": "dispense",
+      "quantity": 3,
+      "timestamp": "2026-10-31T16:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-004",
+      "type": "dispense",
+      "quantity": 2,
+      "timestamp": "2026-10-31T16:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-014",
+      "type": "dispense",
+      "quantity": 2,
+      "timestamp": "2026-10-31T16:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-018",
+      "type": "dispense",
+      "quantity": 2,
+      "timestamp": "2026-10-31T17:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-007",
+      "type": "dispense",
+      "quantity": 1,
+      "timestamp": "2026-10-31T17:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-009",
+      "type": "restock",
+      "quantity": 45,
+      "allocations": [
+        {
+          "lot": "AD-003",
+          "quantity": 45
+        }
+      ],
+      "value": 5.3999999999999995,
+      "timestamp": "2026-11-01T00:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-013",
+      "type": "dispense",
+      "quantity": 2,
+      "timestamp": "2026-11-01T09:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-011",
+      "type": "dispense",
+      "quantity": 2,
+      "timestamp": "2026-11-01T10:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-004",
+      "type": "dispense",
+      "quantity": 1,
+      "timestamp": "2026-11-01T10:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-007",
+      "type": "dispense",
+      "quantity": 2,
+      "timestamp": "2026-11-01T11:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-014",
+      "type": "dispense",
+      "quantity": 1,
+      "timestamp": "2026-11-01T12:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-015",
+      "type": "dispense",
+      "quantity": 1,
+      "timestamp": "2026-11-01T12:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-010",
+      "type": "dispense",
+      "quantity": 1,
+      "timestamp": "2026-11-01T14:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-008",
+      "type": "dispense",
+      "quantity": 4,
+      "timestamp": "2026-11-01T14:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-009",
+      "type": "dispense",
+      "quantity": 3,
+      "timestamp": "2026-11-01T14:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-003",
+      "type": "dispense",
+      "quantity": 3,
+      "timestamp": "2026-11-01T15:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-017",
+      "type": "dispense",
+      "quantity": 1,
+      "timestamp": "2026-11-01T16:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-002",
+      "type": "dispense",
+      "quantity": 6,
+      "timestamp": "2026-11-01T17:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-005",
+      "type": "dispense",
+      "quantity": 4,
+      "timestamp": "2026-11-01T17:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-001",
+      "type": "dispense",
+      "quantity": 9,
+      "timestamp": "2026-11-01T17:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-006",
+      "type": "dispense",
+      "quantity": 2,
+      "timestamp": "2026-11-01T18:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-012",
+      "type": "dispense",
+      "quantity": 4,
+      "timestamp": "2026-11-01T18:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-006",
+      "type": "dispense",
+      "quantity": 2,
+      "timestamp": "2026-11-02T10:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-004",
+      "type": "dispense",
+      "quantity": 1,
+      "timestamp": "2026-11-02T10:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-011",
+      "type": "dispense",
+      "quantity": 2,
+      "timestamp": "2026-11-02T10:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-002",
+      "type": "dispense",
+      "quantity": 5,
+      "timestamp": "2026-11-02T11:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-015",
+      "type": "dispense",
+      "quantity": 2,
+      "timestamp": "2026-11-02T12:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-016",
+      "type": "dispense",
+      "quantity": 2,
+      "timestamp": "2026-11-02T12:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-013",
+      "type": "dispense",
+      "quantity": 1,
+      "timestamp": "2026-11-02T12:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-008",
+      "type": "dispense",
+      "quantity": 5,
+      "timestamp": "2026-11-02T12:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-017",
+      "type": "dispense",
+      "quantity": 2,
+      "timestamp": "2026-11-02T14:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-005",
+      "type": "dispense",
+      "quantity": 4,
+      "timestamp": "2026-11-02T14:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-012",
+      "type": "dispense",
+      "quantity": 4,
+      "timestamp": "2026-11-02T14:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-007",
+      "type": "dispense",
+      "quantity": 3,
+      "timestamp": "2026-11-02T14:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-010",
+      "type": "dispense",
+      "quantity": 2,
+      "timestamp": "2026-11-02T15:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-014",
+      "type": "dispense",
+      "quantity": 2,
+      "timestamp": "2026-11-02T15:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-001",
+      "type": "dispense",
+      "quantity": 9,
+      "timestamp": "2026-11-02T15:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-019",
+      "type": "dispense",
+      "quantity": 1,
+      "timestamp": "2026-11-02T16:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-021",
+      "type": "dispense",
+      "quantity": 1,
+      "timestamp": "2026-11-02T16:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-009",
+      "type": "dispense",
+      "quantity": 1,
+      "timestamp": "2026-11-02T17:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-003",
+      "type": "dispense",
+      "quantity": 3,
+      "timestamp": "2026-11-02T18:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-017",
+      "type": "dispense",
+      "quantity": 1,
+      "timestamp": "2026-11-03T09:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-013",
+      "type": "dispense",
+      "quantity": 1,
+      "timestamp": "2026-11-03T09:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-007",
+      "type": "dispense",
+      "quantity": 1,
+      "timestamp": "2026-11-03T09:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-015",
+      "type": "dispense",
+      "quantity": 2,
+      "timestamp": "2026-11-03T09:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-020",
+      "type": "dispense",
+      "quantity": 1,
+      "timestamp": "2026-11-03T10:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-001",
+      "type": "dispense",
+      "quantity": 9,
+      "timestamp": "2026-11-03T11:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-006",
+      "type": "dispense",
+      "quantity": 2,
+      "timestamp": "2026-11-03T12:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-003",
+      "type": "dispense",
+      "quantity": 3,
+      "timestamp": "2026-11-03T13:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-018",
+      "type": "dispense",
+      "quantity": 2,
+      "timestamp": "2026-11-03T14:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-005",
+      "type": "dispense",
+      "quantity": 3,
+      "timestamp": "2026-11-03T14:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-016",
+      "type": "dispense",
+      "quantity": 2,
+      "timestamp": "2026-11-03T15:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-014",
+      "type": "dispense",
+      "quantity": 1,
+      "timestamp": "2026-11-03T15:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-009",
+      "type": "dispense",
+      "quantity": 3,
+      "timestamp": "2026-11-03T15:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-011",
+      "type": "dispense",
+      "quantity": 3,
+      "timestamp": "2026-11-03T15:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-012",
+      "type": "dispense",
+      "quantity": 3,
+      "timestamp": "2026-11-03T15:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-002",
+      "type": "dispense",
+      "quantity": 4,
+      "timestamp": "2026-11-03T16:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-019",
+      "type": "dispense",
+      "quantity": 1,
+      "timestamp": "2026-11-03T17:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-008",
+      "type": "dispense",
+      "quantity": 4,
+      "timestamp": "2026-11-03T18:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-009",
+      "type": "dispense",
+      "quantity": 2,
+      "timestamp": "2026-11-04T09:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-003",
+      "type": "dispense",
+      "quantity": 3,
+      "timestamp": "2026-11-04T09:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-016",
+      "type": "dispense",
+      "quantity": 2,
+      "timestamp": "2026-11-04T09:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-012",
+      "type": "dispense",
+      "quantity": 4,
+      "timestamp": "2026-11-04T10:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-017",
+      "type": "dispense",
+      "quantity": 2,
+      "timestamp": "2026-11-04T11:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-001",
+      "type": "dispense",
+      "quantity": 9,
+      "timestamp": "2026-11-04T12:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-010",
+      "type": "dispense",
+      "quantity": 1,
+      "timestamp": "2026-11-04T13:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-015",
+      "type": "dispense",
+      "quantity": 2,
+      "timestamp": "2026-11-04T13:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-002",
+      "type": "dispense",
+      "quantity": 4,
+      "timestamp": "2026-11-04T13:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-007",
+      "type": "dispense",
+      "quantity": 1,
+      "timestamp": "2026-11-04T13:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-014",
+      "type": "dispense",
+      "quantity": 2,
+      "timestamp": "2026-11-04T14:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-008",
+      "type": "dispense",
+      "quantity": 3,
+      "timestamp": "2026-11-04T14:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-011",
+      "type": "dispense",
+      "quantity": 3,
+      "timestamp": "2026-11-04T14:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-005",
+      "type": "dispense",
+      "quantity": 3,
+      "timestamp": "2026-11-04T16:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-013",
+      "type": "dispense",
+      "quantity": 1,
+      "timestamp": "2026-11-04T17:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-004",
+      "type": "dispense",
+      "quantity": 2,
+      "timestamp": "2026-11-04T17:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-022",
+      "type": "dispense",
+      "quantity": 1,
+      "timestamp": "2026-11-04T18:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-006",
+      "type": "dispense",
+      "quantity": 2,
+      "timestamp": "2026-11-04T18:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-018",
+      "type": "dispense",
+      "quantity": 1,
+      "timestamp": "2026-11-05T11:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-015",
+      "type": "dispense",
+      "quantity": 1,
+      "timestamp": "2026-11-05T11:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-006",
+      "type": "dispense",
+      "quantity": 2,
+      "timestamp": "2026-11-05T12:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-002",
+      "type": "dispense",
+      "quantity": 4,
+      "timestamp": "2026-11-05T12:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-003",
+      "type": "dispense",
+      "quantity": 3,
+      "timestamp": "2026-11-05T12:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-008",
+      "type": "dispense",
+      "quantity": 5,
+      "timestamp": "2026-11-05T13:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-009",
+      "type": "dispense",
+      "quantity": 2,
+      "timestamp": "2026-11-05T13:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-017",
+      "type": "dispense",
+      "quantity": 1,
+      "timestamp": "2026-11-05T14:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-005",
+      "type": "dispense",
+      "quantity": 3,
+      "timestamp": "2026-11-05T14:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-014",
+      "type": "dispense",
+      "quantity": 1,
+      "timestamp": "2026-11-05T15:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-011",
+      "type": "dispense",
+      "quantity": 2,
+      "timestamp": "2026-11-05T16:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-001",
+      "type": "dispense",
+      "quantity": 9,
+      "timestamp": "2026-11-05T16:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-019",
+      "type": "dispense",
+      "quantity": 2,
+      "timestamp": "2026-11-05T16:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-007",
+      "type": "dispense",
+      "quantity": 2,
+      "timestamp": "2026-11-05T16:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-004",
+      "type": "dispense",
+      "quantity": 1,
+      "timestamp": "2026-11-05T17:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-012",
+      "type": "dispense",
+      "quantity": 3,
+      "timestamp": "2026-11-05T17:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-021",
+      "type": "dispense",
+      "quantity": 1,
+      "timestamp": "2026-11-05T17:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-013",
+      "type": "dispense",
+      "quantity": 3,
+      "timestamp": "2026-11-05T18:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-016",
+      "type": "dispense",
+      "quantity": 1,
+      "timestamp": "2026-11-05T18:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-013",
+      "type": "dispense",
+      "quantity": 2,
+      "timestamp": "2026-11-06T09:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-017",
+      "type": "dispense",
+      "quantity": 1,
+      "timestamp": "2026-11-06T09:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-001",
+      "type": "dispense",
+      "quantity": 9,
+      "timestamp": "2026-11-06T09:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-002",
+      "type": "dispense",
+      "quantity": 5,
+      "timestamp": "2026-11-06T10:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-011",
+      "type": "dispense",
+      "quantity": 1,
+      "timestamp": "2026-11-06T10:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-009",
+      "type": "dispense",
+      "quantity": 2,
+      "timestamp": "2026-11-06T11:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-016",
+      "type": "dispense",
+      "quantity": 1,
+      "timestamp": "2026-11-06T11:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-005",
+      "type": "dispense",
+      "quantity": 3,
+      "timestamp": "2026-11-06T12:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-006",
+      "type": "dispense",
+      "quantity": 2,
+      "timestamp": "2026-11-06T12:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-008",
+      "type": "dispense",
+      "quantity": 4,
+      "timestamp": "2026-11-06T13:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-014",
+      "type": "dispense",
+      "quantity": 2,
+      "timestamp": "2026-11-06T14:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-010",
+      "type": "dispense",
+      "quantity": 2,
+      "timestamp": "2026-11-06T14:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-019",
+      "type": "dispense",
+      "quantity": 2,
+      "timestamp": "2026-11-06T15:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-022",
+      "type": "dispense",
+      "quantity": 1,
+      "timestamp": "2026-11-06T16:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-003",
+      "type": "dispense",
+      "quantity": 3,
+      "timestamp": "2026-11-06T17:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-012",
+      "type": "dispense",
+      "quantity": 4,
+      "timestamp": "2026-11-06T17:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-007",
+      "type": "dispense",
+      "quantity": 2,
+      "timestamp": "2026-11-06T17:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-015",
+      "type": "dispense",
+      "quantity": 1,
+      "timestamp": "2026-11-06T18:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-005",
+      "type": "dispense",
+      "quantity": 4,
+      "timestamp": "2026-11-07T09:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-011",
+      "type": "dispense",
+      "quantity": 2,
+      "timestamp": "2026-11-07T09:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-008",
+      "type": "dispense",
+      "quantity": 4,
+      "timestamp": "2026-11-07T12:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-021",
+      "type": "dispense",
+      "quantity": 1,
+      "timestamp": "2026-11-07T12:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-006",
+      "type": "dispense",
+      "quantity": 3,
+      "timestamp": "2026-11-07T12:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-017",
+      "type": "dispense",
+      "quantity": 1,
+      "timestamp": "2026-11-07T12:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-013",
+      "type": "dispense",
+      "quantity": 2,
+      "timestamp": "2026-11-07T13:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-001",
+      "type": "dispense",
+      "quantity": 9,
+      "timestamp": "2026-11-07T14:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-007",
+      "type": "dispense",
+      "quantity": 2,
+      "timestamp": "2026-11-07T14:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-003",
+      "type": "dispense",
+      "quantity": 3,
+      "timestamp": "2026-11-07T15:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-012",
+      "type": "dispense",
+      "quantity": 4,
+      "timestamp": "2026-11-07T16:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-010",
+      "type": "dispense",
+      "quantity": 1,
+      "timestamp": "2026-11-07T16:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-016",
+      "type": "dispense",
+      "quantity": 2,
+      "timestamp": "2026-11-07T16:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-004",
+      "type": "dispense",
+      "quantity": 1,
+      "timestamp": "2026-11-07T16:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-002",
+      "type": "dispense",
+      "quantity": 5,
+      "timestamp": "2026-11-07T17:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-015",
+      "type": "dispense",
+      "quantity": 2,
+      "timestamp": "2026-11-07T17:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-001",
+      "type": "dispense",
+      "quantity": 9,
+      "timestamp": "2026-11-08T09:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-003",
+      "type": "dispense",
+      "quantity": 3,
+      "timestamp": "2026-11-08T10:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-017",
+      "type": "dispense",
+      "quantity": 1,
+      "timestamp": "2026-11-08T10:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-007",
+      "type": "dispense",
+      "quantity": 3,
+      "timestamp": "2026-11-08T11:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-014",
+      "type": "dispense",
+      "quantity": 1,
+      "timestamp": "2026-11-08T12:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-012",
+      "type": "dispense",
+      "quantity": 4,
+      "timestamp": "2026-11-08T13:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-013",
+      "type": "dispense",
+      "quantity": 3,
+      "timestamp": "2026-11-08T14:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-010",
+      "type": "dispense",
+      "quantity": 2,
+      "timestamp": "2026-11-08T14:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-009",
+      "type": "dispense",
+      "quantity": 2,
+      "timestamp": "2026-11-08T14:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-008",
+      "type": "dispense",
+      "quantity": 4,
+      "timestamp": "2026-11-08T14:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-016",
+      "type": "dispense",
+      "quantity": 2,
+      "timestamp": "2026-11-08T15:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-002",
+      "type": "dispense",
+      "quantity": 4,
+      "timestamp": "2026-11-08T15:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-005",
+      "type": "dispense",
+      "quantity": 4,
+      "timestamp": "2026-11-08T15:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-004",
+      "type": "dispense",
+      "quantity": 2,
+      "timestamp": "2026-11-08T16:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-018",
+      "type": "dispense",
+      "quantity": 1,
+      "timestamp": "2026-11-08T18:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-019",
+      "type": "dispense",
+      "quantity": 2,
+      "timestamp": "2026-11-08T18:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-011",
+      "type": "dispense",
+      "quantity": 3,
+      "timestamp": "2026-11-08T18:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-006",
+      "type": "dispense",
+      "quantity": 3,
+      "timestamp": "2026-11-08T18:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-017",
+      "type": "dispense",
+      "quantity": 1,
+      "timestamp": "2026-11-09T09:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-009",
+      "type": "dispense",
+      "quantity": 3,
+      "timestamp": "2026-11-09T09:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-015",
+      "type": "dispense",
+      "quantity": 1,
+      "timestamp": "2026-11-09T09:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-016",
+      "type": "dispense",
+      "quantity": 2,
+      "timestamp": "2026-11-09T10:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-003",
+      "type": "dispense",
+      "quantity": 3,
+      "timestamp": "2026-11-09T10:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-005",
+      "type": "dispense",
+      "quantity": 4,
+      "timestamp": "2026-11-09T10:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-006",
+      "type": "dispense",
+      "quantity": 3,
+      "timestamp": "2026-11-09T10:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-002",
+      "type": "dispense",
+      "quantity": 3,
+      "timestamp": "2026-11-09T11:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-012",
+      "type": "dispense",
+      "quantity": 3,
+      "timestamp": "2026-11-09T12:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-007",
+      "type": "dispense",
+      "quantity": 3,
+      "timestamp": "2026-11-09T13:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-001",
+      "type": "dispense",
+      "quantity": 9,
+      "timestamp": "2026-11-09T15:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-018",
+      "type": "dispense",
+      "quantity": 1,
+      "timestamp": "2026-11-09T16:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-010",
+      "type": "dispense",
+      "quantity": 2,
+      "timestamp": "2026-11-09T16:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-011",
+      "type": "dispense",
+      "quantity": 1,
+      "timestamp": "2026-11-09T16:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-004",
+      "type": "dispense",
+      "quantity": 1,
+      "timestamp": "2026-11-09T17:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-020",
+      "type": "dispense",
+      "quantity": 1,
+      "timestamp": "2026-11-09T17:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-008",
+      "type": "dispense",
+      "quantity": 4,
+      "timestamp": "2026-11-09T18:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-014",
+      "type": "dispense",
+      "quantity": 1,
+      "timestamp": "2026-11-09T18:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-013",
+      "type": "dispense",
+      "quantity": 3,
+      "timestamp": "2026-11-09T18:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-001",
+      "type": "dispense",
+      "quantity": 9,
+      "timestamp": "2026-11-10T09:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-008",
+      "type": "dispense",
+      "quantity": 4,
+      "timestamp": "2026-11-10T09:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-015",
+      "type": "dispense",
+      "quantity": 2,
+      "timestamp": "2026-11-10T10:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-004",
+      "type": "dispense",
+      "quantity": 1,
+      "timestamp": "2026-11-10T10:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-013",
+      "type": "dispense",
+      "quantity": 1,
+      "timestamp": "2026-11-10T10:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-003",
+      "type": "dispense",
+      "quantity": 3,
+      "timestamp": "2026-11-10T10:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-012",
+      "type": "dispense",
+      "quantity": 4,
+      "timestamp": "2026-11-10T10:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-011",
+      "type": "dispense",
+      "quantity": 1,
+      "timestamp": "2026-11-10T11:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-009",
+      "type": "dispense",
+      "quantity": 2,
+      "timestamp": "2026-11-10T12:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-005",
+      "type": "dispense",
+      "quantity": 3,
+      "timestamp": "2026-11-10T12:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-010",
+      "type": "dispense",
+      "quantity": 1,
+      "timestamp": "2026-11-10T14:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-002",
+      "type": "dispense",
+      "quantity": 5,
+      "timestamp": "2026-11-10T14:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-014",
+      "type": "dispense",
+      "quantity": 2,
+      "timestamp": "2026-11-10T15:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-016",
+      "type": "dispense",
+      "quantity": 2,
+      "timestamp": "2026-11-10T16:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-017",
+      "type": "dispense",
+      "quantity": 1,
+      "timestamp": "2026-11-10T17:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-006",
+      "type": "dispense",
+      "quantity": 1,
+      "timestamp": "2026-11-10T17:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-007",
+      "type": "dispense",
+      "quantity": 1,
+      "timestamp": "2026-11-10T18:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-018",
+      "type": "dispense",
+      "quantity": 1,
+      "timestamp": "2026-11-10T18:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-013",
+      "type": "restock",
+      "quantity": 75,
+      "allocations": [
+        {
+          "lot": "CO-002",
+          "quantity": 75
+        }
+      ],
+      "value": 13.5,
+      "timestamp": "2026-11-11T00:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-001",
+      "type": "restock",
+      "quantity": 30,
+      "allocations": [
+        {
+          "lot": "P-2311",
+          "quantity": 30
+        }
+      ],
+      "value": 1.7999999999999998,
+      "timestamp": "2026-11-11T00:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-009",
+      "type": "dispense",
+      "quantity": 2,
+      "timestamp": "2026-11-11T09:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-014",
+      "type": "dispense",
+      "quantity": 2,
+      "timestamp": "2026-11-11T10:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-012",
+      "type": "dispense",
+      "quantity": 5,
+      "timestamp": "2026-11-11T10:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-019",
+      "type": "dispense",
+      "quantity": 2,
+      "timestamp": "2026-11-11T10:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-008",
+      "type": "dispense",
+      "quantity": 4,
+      "timestamp": "2026-11-11T12:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-018",
+      "type": "dispense",
+      "quantity": 2,
+      "timestamp": "2026-11-11T12:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-006",
+      "type": "dispense",
+      "quantity": 2,
+      "timestamp": "2026-11-11T13:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-016",
+      "type": "dispense",
+      "quantity": 2,
+      "timestamp": "2026-11-11T14:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-002",
+      "type": "dispense",
+      "quantity": 5,
+      "timestamp": "2026-11-11T15:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-010",
+      "type": "dispense",
+      "quantity": 2,
+      "timestamp": "2026-11-11T15:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-004",
+      "type": "dispense",
+      "quantity": 1,
+      "timestamp": "2026-11-11T15:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-003",
+      "type": "dispense",
+      "quantity": 3,
+      "timestamp": "2026-11-11T16:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-011",
+      "type": "dispense",
+      "quantity": 1,
+      "timestamp": "2026-11-11T17:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-017",
+      "type": "dispense",
+      "quantity": 1,
+      "timestamp": "2026-11-11T17:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-013",
+      "type": "dispense",
+      "quantity": 3,
+      "timestamp": "2026-11-11T17:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-001",
+      "type": "dispense",
+      "quantity": 9,
+      "timestamp": "2026-11-11T18:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-007",
+      "type": "dispense",
+      "quantity": 2,
+      "timestamp": "2026-11-11T18:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-005",
+      "type": "dispense",
+      "quantity": 3,
+      "timestamp": "2026-11-11T18:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-015",
+      "type": "dispense",
+      "quantity": 1,
+      "timestamp": "2026-11-11T18:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-002",
+      "type": "dispense",
+      "quantity": 6,
+      "timestamp": "2026-11-12T09:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-007",
+      "type": "dispense",
+      "quantity": 1,
+      "timestamp": "2026-11-12T09:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-013",
+      "type": "dispense",
+      "quantity": 2,
+      "timestamp": "2026-11-12T11:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-008",
+      "type": "dispense",
+      "quantity": 3,
+      "timestamp": "2026-11-12T11:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-006",
+      "type": "dispense",
+      "quantity": 2,
+      "timestamp": "2026-11-12T12:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-014",
+      "type": "dispense",
+      "quantity": 2,
+      "timestamp": "2026-11-12T13:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-001",
+      "type": "dispense",
+      "quantity": 9,
+      "timestamp": "2026-11-12T14:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-011",
+      "type": "dispense",
+      "quantity": 3,
+      "timestamp": "2026-11-12T14:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-004",
+      "type": "dispense",
+      "quantity": 2,
+      "timestamp": "2026-11-12T15:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-012",
+      "type": "dispense",
+      "quantity": 4,
+      "timestamp": "2026-11-12T15:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-018",
+      "type": "dispense",
+      "quantity": 2,
+      "timestamp": "2026-11-12T15:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-005",
+      "type": "dispense",
+      "quantity": 3,
+      "timestamp": "2026-11-12T16:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-010",
+      "type": "dispense",
+      "quantity": 1,
+      "timestamp": "2026-11-12T16:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-003",
+      "type": "dispense",
+      "quantity": 3,
+      "timestamp": "2026-11-12T16:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-016",
+      "type": "dispense",
+      "quantity": 2,
+      "timestamp": "2026-11-12T17:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-021",
+      "type": "dispense",
+      "quantity": 1,
+      "timestamp": "2026-11-12T18:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-009",
+      "type": "dispense",
+      "quantity": 2,
+      "timestamp": "2026-11-12T18:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-019",
+      "type": "dispense",
+      "quantity": 2,
+      "timestamp": "2026-11-12T18:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-014",
+      "type": "dispense",
+      "quantity": 2,
+      "timestamp": "2026-11-13T09:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-001",
+      "type": "dispense",
+      "quantity": 9,
+      "timestamp": "2026-11-13T09:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-017",
+      "type": "dispense",
+      "quantity": 1,
+      "timestamp": "2026-11-13T11:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-012",
+      "type": "dispense",
+      "quantity": 3,
+      "timestamp": "2026-11-13T11:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-002",
+      "type": "dispense",
+      "quantity": 6,
+      "timestamp": "2026-11-13T11:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-018",
+      "type": "dispense",
+      "quantity": 1,
+      "timestamp": "2026-11-13T11:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-009",
+      "type": "dispense",
+      "quantity": 3,
+      "timestamp": "2026-11-13T12:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-010",
+      "type": "dispense",
+      "quantity": 2,
+      "timestamp": "2026-11-13T13:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-015",
+      "type": "dispense",
+      "quantity": 1,
+      "timestamp": "2026-11-13T13:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-011",
+      "type": "dispense",
+      "quantity": 2,
+      "timestamp": "2026-11-13T14:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-007",
+      "type": "dispense",
+      "quantity": 3,
+      "timestamp": "2026-11-13T14:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-013",
+      "type": "dispense",
+      "quantity": 3,
+      "timestamp": "2026-11-13T14:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-019",
+      "type": "dispense",
+      "quantity": 1,
+      "timestamp": "2026-11-13T15:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-008",
+      "type": "dispense",
+      "quantity": 4,
+      "timestamp": "2026-11-13T15:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-006",
+      "type": "dispense",
+      "quantity": 3,
+      "timestamp": "2026-11-13T17:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-005",
+      "type": "dispense",
+      "quantity": 4,
+      "timestamp": "2026-11-13T17:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-003",
+      "type": "dispense",
+      "quantity": 3,
+      "timestamp": "2026-11-13T18:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-002",
+      "type": "dispense",
+      "quantity": 4,
+      "timestamp": "2026-11-14T09:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-004",
+      "type": "dispense",
+      "quantity": 2,
+      "timestamp": "2026-11-14T09:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-013",
+      "type": "dispense",
+      "quantity": 1,
+      "timestamp": "2026-11-14T09:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-006",
+      "type": "dispense",
+      "quantity": 1,
+      "timestamp": "2026-11-14T09:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-022",
+      "type": "dispense",
+      "quantity": 1,
+      "timestamp": "2026-11-14T10:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-010",
+      "type": "dispense",
+      "quantity": 1,
+      "timestamp": "2026-11-14T10:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-007",
+      "type": "dispense",
+      "quantity": 2,
+      "timestamp": "2026-11-14T10:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-012",
+      "type": "dispense",
+      "quantity": 4,
+      "timestamp": "2026-11-14T11:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-001",
+      "type": "dispense",
+      "quantity": 9,
+      "timestamp": "2026-11-14T11:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-014",
+      "type": "dispense",
+      "quantity": 3,
+      "timestamp": "2026-11-14T11:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-008",
+      "type": "dispense",
+      "quantity": 5,
+      "timestamp": "2026-11-14T14:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-018",
+      "type": "dispense",
+      "quantity": 1,
+      "timestamp": "2026-11-14T14:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-016",
+      "type": "dispense",
+      "quantity": 1,
+      "timestamp": "2026-11-14T15:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-011",
+      "type": "dispense",
+      "quantity": 2,
+      "timestamp": "2026-11-14T15:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-009",
+      "type": "dispense",
+      "quantity": 2,
+      "timestamp": "2026-11-14T16:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-003",
+      "type": "dispense",
+      "quantity": 3,
+      "timestamp": "2026-11-14T17:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-005",
+      "type": "dispense",
+      "quantity": 4,
+      "timestamp": "2026-11-14T18:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-008",
+      "type": "dispense",
+      "quantity": 4,
+      "timestamp": "2026-11-15T09:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-007",
+      "type": "dispense",
+      "quantity": 3,
+      "timestamp": "2026-11-15T09:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-018",
+      "type": "dispense",
+      "quantity": 1,
+      "timestamp": "2026-11-15T09:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-001",
+      "type": "dispense",
+      "quantity": 9,
+      "timestamp": "2026-11-15T09:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-004",
+      "type": "dispense",
+      "quantity": 1,
+      "timestamp": "2026-11-15T10:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-015",
+      "type": "dispense",
+      "quantity": 1,
+      "timestamp": "2026-11-15T11:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-016",
+      "type": "dispense",
+      "quantity": 1,
+      "timestamp": "2026-11-15T11:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-012",
+      "type": "dispense",
+      "quantity": 3,
+      "timestamp": "2026-11-15T14:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-009",
+      "type": "dispense",
+      "quantity": 2,
+      "timestamp": "2026-11-15T15:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-002",
+      "type": "dispense",
+      "quantity": 5,
+      "timestamp": "2026-11-15T15:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-014",
+      "type": "dispense",
+      "quantity": 2,
+      "timestamp": "2026-11-15T16:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-019",
+      "type": "dispense",
+      "quantity": 2,
+      "timestamp": "2026-11-15T16:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-013",
+      "type": "dispense",
+      "quantity": 3,
+      "timestamp": "2026-11-15T16:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-006",
+      "type": "dispense",
+      "quantity": 1,
+      "timestamp": "2026-11-15T17:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-005",
+      "type": "dispense",
+      "quantity": 3,
+      "timestamp": "2026-11-15T17:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-011",
+      "type": "dispense",
+      "quantity": 3,
+      "timestamp": "2026-11-15T18:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-003",
+      "type": "dispense",
+      "quantity": 3,
+      "timestamp": "2026-11-15T18:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-007",
+      "type": "dispense",
+      "quantity": 2,
+      "timestamp": "2026-11-16T10:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-009",
+      "type": "dispense",
+      "quantity": 2,
+      "timestamp": "2026-11-16T11:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-005",
+      "type": "dispense",
+      "quantity": 4,
+      "timestamp": "2026-11-16T12:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-014",
+      "type": "dispense",
+      "quantity": 1,
+      "timestamp": "2026-11-16T13:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-001",
+      "type": "dispense",
+      "quantity": 9,
+      "timestamp": "2026-11-16T13:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-017",
+      "type": "dispense",
+      "quantity": 1,
+      "timestamp": "2026-11-16T13:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-019",
+      "type": "dispense",
+      "quantity": 2,
+      "timestamp": "2026-11-16T14:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-010",
+      "type": "dispense",
+      "quantity": 1,
+      "timestamp": "2026-11-16T14:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-022",
+      "type": "dispense",
+      "quantity": 1,
+      "timestamp": "2026-11-16T14:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-008",
+      "type": "dispense",
+      "quantity": 5,
+      "timestamp": "2026-11-16T14:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-012",
+      "type": "dispense",
+      "quantity": 5,
+      "timestamp": "2026-11-16T15:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-013",
+      "type": "dispense",
+      "quantity": 3,
+      "timestamp": "2026-11-16T15:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-011",
+      "type": "dispense",
+      "quantity": 2,
+      "timestamp": "2026-11-16T17:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-002",
+      "type": "dispense",
+      "quantity": 6,
+      "timestamp": "2026-11-16T17:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-003",
+      "type": "dispense",
+      "quantity": 3,
+      "timestamp": "2026-11-16T18:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-016",
+      "type": "dispense",
+      "quantity": 1,
+      "timestamp": "2026-11-16T18:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-006",
+      "type": "dispense",
+      "quantity": 2,
+      "timestamp": "2026-11-16T18:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-020",
+      "type": "dispense",
+      "quantity": 1,
+      "timestamp": "2026-11-17T09:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-004",
+      "type": "dispense",
+      "quantity": 1,
+      "timestamp": "2026-11-17T12:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-011",
+      "type": "dispense",
+      "quantity": 2,
+      "timestamp": "2026-11-17T12:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-014",
+      "type": "dispense",
+      "quantity": 3,
+      "timestamp": "2026-11-17T12:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-016",
+      "type": "dispense",
+      "quantity": 1,
+      "timestamp": "2026-11-17T12:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-008",
+      "type": "dispense",
+      "quantity": 4,
+      "timestamp": "2026-11-17T13:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-007",
+      "type": "dispense",
+      "quantity": 2,
+      "timestamp": "2026-11-17T14:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-018",
+      "type": "dispense",
+      "quantity": 1,
+      "timestamp": "2026-11-17T14:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-002",
+      "type": "dispense",
+      "quantity": 5,
+      "timestamp": "2026-11-17T15:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-003",
+      "type": "dispense",
+      "quantity": 3,
+      "timestamp": "2026-11-17T15:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-013",
+      "type": "dispense",
+      "quantity": 2,
+      "timestamp": "2026-11-17T16:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-009",
+      "type": "dispense",
+      "quantity": 2,
+      "timestamp": "2026-11-17T17:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-015",
+      "type": "dispense",
+      "quantity": 2,
+      "timestamp": "2026-11-17T17:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-012",
+      "type": "dispense",
+      "quantity": 3,
+      "timestamp": "2026-11-17T17:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-005",
+      "type": "dispense",
+      "quantity": 4,
+      "timestamp": "2026-11-17T17:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-001",
+      "type": "dispense",
+      "quantity": 9,
+      "timestamp": "2026-11-17T17:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-017",
+      "type": "dispense",
+      "quantity": 1,
+      "timestamp": "2026-11-17T18:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-006",
+      "type": "dispense",
+      "quantity": 2,
+      "timestamp": "2026-11-17T18:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-007",
+      "type": "dispense",
+      "quantity": 2,
+      "timestamp": "2026-11-18T09:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-012",
+      "type": "dispense",
+      "quantity": 5,
+      "timestamp": "2026-11-18T11:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-008",
+      "type": "dispense",
+      "quantity": 4,
+      "timestamp": "2026-11-18T11:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-015",
+      "type": "dispense",
+      "quantity": 2,
+      "timestamp": "2026-11-18T12:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-006",
+      "type": "dispense",
+      "quantity": 2,
+      "timestamp": "2026-11-18T12:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-001",
+      "type": "dispense",
+      "quantity": 9,
+      "timestamp": "2026-11-18T13:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-021",
+      "type": "dispense",
+      "quantity": 1,
+      "timestamp": "2026-11-18T13:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-003",
+      "type": "dispense",
+      "quantity": 3,
+      "timestamp": "2026-11-18T13:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-011",
+      "type": "dispense",
+      "quantity": 1,
+      "timestamp": "2026-11-18T14:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-014",
+      "type": "dispense",
+      "quantity": 2,
+      "timestamp": "2026-11-18T14:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-009",
+      "type": "dispense",
+      "quantity": 3,
+      "timestamp": "2026-11-18T14:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-005",
+      "type": "dispense",
+      "quantity": 4,
+      "timestamp": "2026-11-18T15:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-013",
+      "type": "dispense",
+      "quantity": 2,
+      "timestamp": "2026-11-18T16:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-022",
+      "type": "dispense",
+      "quantity": 1,
+      "timestamp": "2026-11-18T17:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-016",
+      "type": "dispense",
+      "quantity": 2,
+      "timestamp": "2026-11-18T17:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-002",
+      "type": "dispense",
+      "quantity": 5,
+      "timestamp": "2026-11-18T18:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-014",
+      "type": "dispense",
+      "quantity": 3,
+      "timestamp": "2026-11-19T09:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-018",
+      "type": "dispense",
+      "quantity": 3,
+      "timestamp": "2026-11-19T10:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-015",
+      "type": "dispense",
+      "quantity": 1,
+      "timestamp": "2026-11-19T10:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-019",
+      "type": "dispense",
+      "quantity": 1,
+      "timestamp": "2026-11-19T10:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-002",
+      "type": "dispense",
+      "quantity": 3,
+      "timestamp": "2026-11-19T10:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-011",
+      "type": "dispense",
+      "quantity": 2,
+      "timestamp": "2026-11-19T10:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-003",
+      "type": "dispense",
+      "quantity": 3,
+      "timestamp": "2026-11-19T12:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-006",
+      "type": "dispense",
+      "quantity": 2,
+      "timestamp": "2026-11-19T12:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-009",
+      "type": "dispense",
+      "quantity": 2,
+      "timestamp": "2026-11-19T13:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-004",
+      "type": "dispense",
+      "quantity": 1,
+      "timestamp": "2026-11-19T14:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-013",
+      "type": "dispense",
+      "quantity": 2,
+      "timestamp": "2026-11-19T14:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-012",
+      "type": "dispense",
+      "quantity": 5,
+      "timestamp": "2026-11-19T14:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-007",
+      "type": "dispense",
+      "quantity": 1,
+      "timestamp": "2026-11-19T15:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-008",
+      "type": "dispense",
+      "quantity": 3,
+      "timestamp": "2026-11-19T16:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-005",
+      "type": "dispense",
+      "quantity": 4,
+      "timestamp": "2026-11-19T16:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-017",
+      "type": "dispense",
+      "quantity": 2,
+      "timestamp": "2026-11-19T16:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-010",
+      "type": "dispense",
+      "quantity": 2,
+      "timestamp": "2026-11-19T16:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-001",
+      "type": "dispense",
+      "quantity": 9,
+      "timestamp": "2026-11-19T16:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-009",
+      "type": "dispense",
+      "quantity": 3,
+      "timestamp": "2026-11-20T10:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-014",
+      "type": "dispense",
+      "quantity": 2,
+      "timestamp": "2026-11-20T11:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-003",
+      "type": "dispense",
+      "quantity": 3,
+      "timestamp": "2026-11-20T11:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-017",
+      "type": "dispense",
+      "quantity": 2,
+      "timestamp": "2026-11-20T12:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-004",
+      "type": "dispense",
+      "quantity": 2,
+      "timestamp": "2026-11-20T12:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-010",
+      "type": "dispense",
+      "quantity": 1,
+      "timestamp": "2026-11-20T13:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-006",
+      "type": "dispense",
+      "quantity": 3,
+      "timestamp": "2026-11-20T13:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-005",
+      "type": "dispense",
+      "quantity": 4,
+      "timestamp": "2026-11-20T14:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-013",
+      "type": "dispense",
+      "quantity": 3,
+      "timestamp": "2026-11-20T14:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-002",
+      "type": "dispense",
+      "quantity": 6,
+      "timestamp": "2026-11-20T14:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-007",
+      "type": "dispense",
+      "quantity": 1,
+      "timestamp": "2026-11-20T15:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-016",
+      "type": "dispense",
+      "quantity": 1,
+      "timestamp": "2026-11-20T16:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-001",
+      "type": "dispense",
+      "quantity": 9,
+      "timestamp": "2026-11-20T16:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-012",
+      "type": "dispense",
+      "quantity": 3,
+      "timestamp": "2026-11-20T17:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-015",
+      "type": "dispense",
+      "quantity": 1,
+      "timestamp": "2026-11-20T17:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-008",
+      "type": "dispense",
+      "quantity": 4,
+      "timestamp": "2026-11-20T17:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-011",
+      "type": "dispense",
+      "quantity": 2,
+      "timestamp": "2026-11-20T17:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-021",
+      "type": "dispense",
+      "quantity": 2,
+      "timestamp": "2026-11-21T09:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-001",
+      "type": "dispense",
+      "quantity": 9,
+      "timestamp": "2026-11-21T09:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-005",
+      "type": "dispense",
+      "quantity": 3,
+      "timestamp": "2026-11-21T09:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-003",
+      "type": "dispense",
+      "quantity": 3,
+      "timestamp": "2026-11-21T10:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-019",
+      "type": "dispense",
+      "quantity": 2,
+      "timestamp": "2026-11-21T11:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-016",
+      "type": "dispense",
+      "quantity": 2,
+      "timestamp": "2026-11-21T11:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-018",
+      "type": "dispense",
+      "quantity": 2,
+      "timestamp": "2026-11-21T12:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-013",
+      "type": "dispense",
+      "quantity": 1,
+      "timestamp": "2026-11-21T12:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-008",
+      "type": "dispense",
+      "quantity": 5,
+      "timestamp": "2026-11-21T13:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-020",
+      "type": "dispense",
+      "quantity": 1,
+      "timestamp": "2026-11-21T14:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-012",
+      "type": "dispense",
+      "quantity": 3,
+      "timestamp": "2026-11-21T14:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-011",
+      "type": "dispense",
+      "quantity": 2,
+      "timestamp": "2026-11-21T14:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-015",
+      "type": "dispense",
+      "quantity": 1,
+      "timestamp": "2026-11-21T15:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-010",
+      "type": "dispense",
+      "quantity": 1,
+      "timestamp": "2026-11-21T15:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-009",
+      "type": "dispense",
+      "quantity": 3,
+      "timestamp": "2026-11-21T15:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-007",
+      "type": "dispense",
+      "quantity": 3,
+      "timestamp": "2026-11-21T15:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-017",
+      "type": "dispense",
+      "quantity": 2,
+      "timestamp": "2026-11-21T17:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-002",
+      "type": "dispense",
+      "quantity": 5,
+      "timestamp": "2026-11-21T17:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-006",
+      "type": "dispense",
+      "quantity": 3,
+      "timestamp": "2026-11-21T17:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-014",
+      "type": "dispense",
+      "quantity": 2,
+      "timestamp": "2026-11-21T18:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-004",
+      "type": "dispense",
+      "quantity": 1,
+      "timestamp": "2026-11-21T18:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-022",
+      "type": "dispense",
+      "quantity": 1,
+      "timestamp": "2026-11-21T18:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-013",
+      "type": "dispense",
+      "quantity": 1,
+      "timestamp": "2026-11-22T09:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-022",
+      "type": "dispense",
+      "quantity": 1,
+      "timestamp": "2026-11-22T09:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-014",
+      "type": "dispense",
+      "quantity": 1,
+      "timestamp": "2026-11-22T09:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-002",
+      "type": "dispense",
+      "quantity": 5,
+      "timestamp": "2026-11-22T10:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-005",
+      "type": "dispense",
+      "quantity": 4,
+      "timestamp": "2026-11-22T11:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-016",
+      "type": "dispense",
+      "quantity": 1,
+      "timestamp": "2026-11-22T12:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-010",
+      "type": "dispense",
+      "quantity": 2,
+      "timestamp": "2026-11-22T12:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-017",
+      "type": "dispense",
+      "quantity": 1,
+      "timestamp": "2026-11-22T14:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-007",
+      "type": "dispense",
+      "quantity": 3,
+      "timestamp": "2026-11-22T14:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-008",
+      "type": "dispense",
+      "quantity": 5,
+      "timestamp": "2026-11-22T14:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-006",
+      "type": "dispense",
+      "quantity": 1,
+      "timestamp": "2026-11-22T14:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-003",
+      "type": "dispense",
+      "quantity": 3,
+      "timestamp": "2026-11-22T15:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-018",
+      "type": "dispense",
+      "quantity": 1,
+      "timestamp": "2026-11-22T15:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-001",
+      "type": "dispense",
+      "quantity": 9,
+      "timestamp": "2026-11-22T15:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-012",
+      "type": "dispense",
+      "quantity": 5,
+      "timestamp": "2026-11-22T15:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-009",
+      "type": "dispense",
+      "quantity": 1,
+      "timestamp": "2026-11-22T17:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-015",
+      "type": "dispense",
+      "quantity": 3,
+      "timestamp": "2026-11-22T18:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-007",
+      "type": "dispense",
+      "quantity": 2,
+      "timestamp": "2026-11-23T09:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-014",
+      "type": "dispense",
+      "quantity": 3,
+      "timestamp": "2026-11-23T10:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-016",
+      "type": "dispense",
+      "quantity": 2,
+      "timestamp": "2026-11-23T11:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-008",
+      "type": "dispense",
+      "quantity": 4,
+      "timestamp": "2026-11-23T11:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-010",
+      "type": "dispense",
+      "quantity": 1,
+      "timestamp": "2026-11-23T11:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-003",
+      "type": "dispense",
+      "quantity": 3,
+      "timestamp": "2026-11-23T11:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-009",
+      "type": "dispense",
+      "quantity": 2,
+      "timestamp": "2026-11-23T12:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-022",
+      "type": "dispense",
+      "quantity": 1,
+      "timestamp": "2026-11-23T12:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-001",
+      "type": "dispense",
+      "quantity": 9,
+      "timestamp": "2026-11-23T13:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-012",
+      "type": "dispense",
+      "quantity": 5,
+      "timestamp": "2026-11-23T13:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-013",
+      "type": "dispense",
+      "quantity": 1,
+      "timestamp": "2026-11-23T14:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-002",
+      "type": "dispense",
+      "quantity": 6,
+      "timestamp": "2026-11-23T14:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-017",
+      "type": "dispense",
+      "quantity": 1,
+      "timestamp": "2026-11-23T15:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-006",
+      "type": "dispense",
+      "quantity": 1,
+      "timestamp": "2026-11-23T16:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-011",
+      "type": "dispense",
+      "quantity": 2,
+      "timestamp": "2026-11-23T17:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-018",
+      "type": "dispense",
+      "quantity": 1,
+      "timestamp": "2026-11-24T09:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-008",
+      "type": "dispense",
+      "quantity": 4,
+      "timestamp": "2026-11-24T09:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-012",
+      "type": "dispense",
+      "quantity": 3,
+      "timestamp": "2026-11-24T09:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-019",
+      "type": "dispense",
+      "quantity": 2,
+      "timestamp": "2026-11-24T09:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-016",
+      "type": "dispense",
+      "quantity": 2,
+      "timestamp": "2026-11-24T10:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-009",
+      "type": "dispense",
+      "quantity": 3,
+      "timestamp": "2026-11-24T10:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-014",
+      "type": "dispense",
+      "quantity": 2,
+      "timestamp": "2026-11-24T10:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-007",
+      "type": "dispense",
+      "quantity": 2,
+      "timestamp": "2026-11-24T11:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-013",
+      "type": "dispense",
+      "quantity": 1,
+      "timestamp": "2026-11-24T12:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-006",
+      "type": "dispense",
+      "quantity": 2,
+      "timestamp": "2026-11-24T12:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-003",
+      "type": "dispense",
+      "quantity": 3,
+      "timestamp": "2026-11-24T14:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-010",
+      "type": "dispense",
+      "quantity": 1,
+      "timestamp": "2026-11-24T14:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-004",
+      "type": "dispense",
+      "quantity": 1,
+      "timestamp": "2026-11-24T16:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-011",
+      "type": "dispense",
+      "quantity": 3,
+      "timestamp": "2026-11-24T16:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-022",
+      "type": "dispense",
+      "quantity": 1,
+      "timestamp": "2026-11-24T16:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-020",
+      "type": "dispense",
+      "quantity": 1,
+      "timestamp": "2026-11-24T16:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-017",
+      "type": "dispense",
+      "quantity": 1,
+      "timestamp": "2026-11-24T16:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-001",
+      "type": "dispense",
+      "quantity": 9,
+      "timestamp": "2026-11-24T17:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-002",
+      "type": "dispense",
+      "quantity": 5,
+      "timestamp": "2026-11-24T17:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-016",
+      "type": "dispense",
+      "quantity": 3,
+      "timestamp": "2026-11-25T09:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-003",
+      "type": "dispense",
+      "quantity": 3,
+      "timestamp": "2026-11-25T10:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-006",
+      "type": "dispense",
+      "quantity": 1,
+      "timestamp": "2026-11-25T10:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-012",
+      "type": "dispense",
+      "quantity": 6,
+      "timestamp": "2026-11-25T11:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-001",
+      "type": "dispense",
+      "quantity": 9,
+      "timestamp": "2026-11-25T12:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-014",
+      "type": "dispense",
+      "quantity": 2,
+      "timestamp": "2026-11-25T12:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-010",
+      "type": "dispense",
+      "quantity": 1,
+      "timestamp": "2026-11-25T13:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-020",
+      "type": "dispense",
+      "quantity": 1,
+      "timestamp": "2026-11-25T14:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-017",
+      "type": "dispense",
+      "quantity": 1,
+      "timestamp": "2026-11-25T15:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-018",
+      "type": "dispense",
+      "quantity": 1,
+      "timestamp": "2026-11-25T15:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-008",
+      "type": "dispense",
+      "quantity": 5,
+      "timestamp": "2026-11-25T15:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-004",
+      "type": "dispense",
+      "quantity": 1,
+      "timestamp": "2026-11-25T16:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-007",
+      "type": "dispense",
+      "quantity": 2,
+      "timestamp": "2026-11-25T17:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-009",
+      "type": "dispense",
+      "quantity": 1,
+      "timestamp": "2026-11-25T18:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-011",
+      "type": "dispense",
+      "quantity": 3,
+      "timestamp": "2026-11-25T18:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-002",
+      "type": "dispense",
+      "quantity": 6,
+      "timestamp": "2026-11-25T18:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-016",
+      "type": "dispense",
+      "quantity": 1,
+      "timestamp": "2026-11-26T09:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-011",
+      "type": "dispense",
+      "quantity": 3,
+      "timestamp": "2026-11-26T10:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-014",
+      "type": "dispense",
+      "quantity": 2,
+      "timestamp": "2026-11-26T10:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-019",
+      "type": "dispense",
+      "quantity": 1,
+      "timestamp": "2026-11-26T11:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-010",
+      "type": "dispense",
+      "quantity": 2,
+      "timestamp": "2026-11-26T11:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-002",
+      "type": "dispense",
+      "quantity": 5,
+      "timestamp": "2026-11-26T11:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-003",
+      "type": "dispense",
+      "quantity": 3,
+      "timestamp": "2026-11-26T12:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-007",
+      "type": "dispense",
+      "quantity": 1,
+      "timestamp": "2026-11-26T12:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-009",
+      "type": "dispense",
+      "quantity": 2,
+      "timestamp": "2026-11-26T14:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-001",
+      "type": "dispense",
+      "quantity": 9,
+      "timestamp": "2026-11-26T14:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-012",
+      "type": "dispense",
+      "quantity": 4,
+      "timestamp": "2026-11-26T14:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-006",
+      "type": "dispense",
+      "quantity": 3,
+      "timestamp": "2026-11-26T15:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-015",
+      "type": "dispense",
+      "quantity": 1,
+      "timestamp": "2026-11-26T16:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-008",
+      "type": "dispense",
+      "quantity": 5,
+      "timestamp": "2026-11-26T17:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-013",
+      "type": "dispense",
+      "quantity": 1,
+      "timestamp": "2026-11-26T17:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-018",
+      "type": "dispense",
+      "quantity": 2,
+      "timestamp": "2026-11-26T18:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-017",
+      "type": "dispense",
+      "quantity": 1,
+      "timestamp": "2026-11-26T18:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-014",
+      "type": "dispense",
+      "quantity": 2,
+      "timestamp": "2026-11-27T09:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-016",
+      "type": "dispense",
+      "quantity": 1,
+      "timestamp": "2026-11-27T10:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-012",
+      "type": "dispense",
+      "quantity": 5,
+      "timestamp": "2026-11-27T10:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-003",
+      "type": "dispense",
+      "quantity": 3,
+      "timestamp": "2026-11-27T11:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-008",
+      "type": "dispense",
+      "quantity": 5,
+      "timestamp": "2026-11-27T11:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-018",
+      "type": "dispense",
+      "quantity": 1,
+      "timestamp": "2026-11-27T12:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-007",
+      "type": "dispense",
+      "quantity": 2,
+      "timestamp": "2026-11-27T12:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-002",
+      "type": "dispense",
+      "quantity": 3,
+      "timestamp": "2026-11-27T13:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-019",
+      "type": "dispense",
+      "quantity": 2,
+      "timestamp": "2026-11-27T14:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-013",
+      "type": "dispense",
+      "quantity": 1,
+      "timestamp": "2026-11-27T14:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-006",
+      "type": "dispense",
+      "quantity": 2,
+      "timestamp": "2026-11-27T14:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-011",
+      "type": "dispense",
+      "quantity": 1,
+      "timestamp": "2026-11-27T16:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-009",
+      "type": "dispense",
+      "quantity": 1,
+      "timestamp": "2026-11-27T16:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-001",
+      "type": "dispense",
+      "quantity": 9,
+      "timestamp": "2026-11-27T18:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-015",
+      "type": "dispense",
+      "quantity": 3,
+      "timestamp": "2026-11-28T09:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-002",
+      "type": "dispense",
+      "quantity": 6,
+      "timestamp": "2026-11-28T09:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-016",
+      "type": "dispense",
+      "quantity": 3,
+      "timestamp": "2026-11-28T09:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-001",
+      "type": "dispense",
+      "quantity": 9,
+      "timestamp": "2026-11-28T09:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-006",
+      "type": "dispense",
+      "quantity": 3,
+      "timestamp": "2026-11-28T10:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-013",
+      "type": "dispense",
+      "quantity": 1,
+      "timestamp": "2026-11-28T11:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-007",
+      "type": "dispense",
+      "quantity": 2,
+      "timestamp": "2026-11-28T11:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-008",
+      "type": "dispense",
+      "quantity": 4,
+      "timestamp": "2026-11-28T11:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-020",
+      "type": "dispense",
+      "quantity": 2,
+      "timestamp": "2026-11-28T12:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-012",
+      "type": "dispense",
+      "quantity": 5,
+      "timestamp": "2026-11-28T15:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-011",
+      "type": "dispense",
+      "quantity": 2,
+      "timestamp": "2026-11-28T15:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-009",
+      "type": "dispense",
+      "quantity": 1,
+      "timestamp": "2026-11-28T16:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-017",
+      "type": "dispense",
+      "quantity": 2,
+      "timestamp": "2026-11-28T17:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-003",
+      "type": "dispense",
+      "quantity": 3,
+      "timestamp": "2026-11-28T17:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-019",
+      "type": "dispense",
+      "quantity": 1,
+      "timestamp": "2026-11-28T17:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-009",
+      "type": "dispense",
+      "quantity": 2,
+      "timestamp": "2026-11-29T10:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-019",
+      "type": "dispense",
+      "quantity": 1,
+      "timestamp": "2026-11-29T10:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-001",
+      "type": "dispense",
+      "quantity": 9,
+      "timestamp": "2026-11-29T11:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-003",
+      "type": "dispense",
+      "quantity": 3,
+      "timestamp": "2026-11-29T11:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-008",
+      "type": "dispense",
+      "quantity": 5,
+      "timestamp": "2026-11-29T11:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-015",
+      "type": "dispense",
+      "quantity": 2,
+      "timestamp": "2026-11-29T11:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-013",
+      "type": "dispense",
+      "quantity": 2,
+      "timestamp": "2026-11-29T12:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-014",
+      "type": "dispense",
+      "quantity": 3,
+      "timestamp": "2026-11-29T12:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-007",
+      "type": "dispense",
+      "quantity": 2,
+      "timestamp": "2026-11-29T12:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-011",
+      "type": "dispense",
+      "quantity": 2,
+      "timestamp": "2026-11-29T13:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-004",
+      "type": "dispense",
+      "quantity": 1,
+      "timestamp": "2026-11-29T13:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-002",
+      "type": "dispense",
+      "quantity": 5,
+      "timestamp": "2026-11-29T13:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-010",
+      "type": "dispense",
+      "quantity": 1,
+      "timestamp": "2026-11-29T14:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-016",
+      "type": "dispense",
+      "quantity": 2,
+      "timestamp": "2026-11-29T15:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-017",
+      "type": "dispense",
+      "quantity": 2,
+      "timestamp": "2026-11-29T16:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-012",
+      "type": "dispense",
+      "quantity": 3,
+      "timestamp": "2026-11-29T18:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-006",
+      "type": "dispense",
+      "quantity": 2,
+      "timestamp": "2026-11-29T18:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-014",
+      "type": "dispense",
+      "quantity": 3,
+      "timestamp": "2026-11-30T09:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-004",
+      "type": "dispense",
+      "quantity": 1,
+      "timestamp": "2026-11-30T09:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-006",
+      "type": "dispense",
+      "quantity": 2,
+      "timestamp": "2026-11-30T09:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-008",
+      "type": "dispense",
+      "quantity": 4,
+      "timestamp": "2026-11-30T10:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-003",
+      "type": "dispense",
+      "quantity": 3,
+      "timestamp": "2026-11-30T11:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-009",
+      "type": "dispense",
+      "quantity": 1,
+      "timestamp": "2026-11-30T12:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-018",
+      "type": "dispense",
+      "quantity": 1,
+      "timestamp": "2026-11-30T12:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-013",
+      "type": "dispense",
+      "quantity": 1,
+      "timestamp": "2026-11-30T12:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-015",
+      "type": "dispense",
+      "quantity": 1,
+      "timestamp": "2026-11-30T12:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-011",
+      "type": "dispense",
+      "quantity": 2,
+      "timestamp": "2026-11-30T13:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-012",
+      "type": "dispense",
+      "quantity": 6,
+      "timestamp": "2026-11-30T13:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-002",
+      "type": "dispense",
+      "quantity": 5,
+      "timestamp": "2026-11-30T14:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-021",
+      "type": "dispense",
+      "quantity": 1,
+      "timestamp": "2026-11-30T14:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-007",
+      "type": "dispense",
+      "quantity": 3,
+      "timestamp": "2026-11-30T15:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-001",
+      "type": "dispense",
+      "quantity": 9,
+      "timestamp": "2026-11-30T18:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-019",
+      "type": "dispense",
+      "quantity": 2,
+      "timestamp": "2026-12-01T09:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-001",
+      "type": "dispense",
+      "quantity": 9,
+      "timestamp": "2026-12-01T10:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-008",
+      "type": "dispense",
+      "quantity": 4,
+      "timestamp": "2026-12-01T11:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-013",
+      "type": "dispense",
+      "quantity": 2,
+      "timestamp": "2026-12-01T12:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-014",
+      "type": "dispense",
+      "quantity": 2,
+      "timestamp": "2026-12-01T12:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-006",
+      "type": "dispense",
+      "quantity": 1,
+      "timestamp": "2026-12-01T13:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-003",
+      "type": "dispense",
+      "quantity": 3,
+      "timestamp": "2026-12-01T14:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-012",
+      "type": "dispense",
+      "quantity": 4,
+      "timestamp": "2026-12-01T14:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-020",
+      "type": "dispense",
+      "quantity": 1,
+      "timestamp": "2026-12-01T14:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-007",
+      "type": "dispense",
+      "quantity": 3,
+      "timestamp": "2026-12-01T14:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-018",
+      "type": "dispense",
+      "quantity": 2,
+      "timestamp": "2026-12-01T16:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-009",
+      "type": "dispense",
+      "quantity": 2,
+      "timestamp": "2026-12-01T17:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-011",
+      "type": "dispense",
+      "quantity": 1,
+      "timestamp": "2026-12-01T17:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-002",
+      "type": "dispense",
+      "quantity": 6,
+      "timestamp": "2026-12-01T17:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-010",
+      "type": "dispense",
+      "quantity": 2,
+      "timestamp": "2026-12-01T18:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-017",
+      "type": "dispense",
+      "quantity": 1,
+      "timestamp": "2026-12-01T18:00:00.000Z"
+    },
+    {
+      "medicineId": "MED-015",
+      "type": "dispense",
+      "quantity": 1,
+      "timestamp": "2026-12-01T18:00:00.000Z"
+    }
+  ]
+}

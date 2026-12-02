@@ -1,0 +1,14 @@
+name: pharmacy_tracker
+description: >-
+  Pharmacy inventory and expiry tracker. Stores medicines and their batches,
+  dispenses First-Expiry-First-Out, raises expiry and stock alerts, finds
+  substitutes by active ingredient and suggests reorders.
+version: 1.0.0
+publish_to: none
+
+environment:
+  sdk: ^3.5.0
+
+dev_dependencies:
+  lints: ^5.0.0
+  test: ^1.25.0
