@@ -16,7 +16,7 @@ reorders from sales history, and saves everything to a JSON file.
 ## Build and run
 
 ```bash
-cd pharmacy_tracker
+cd dart_code                       # from the repository root
 dart pub get                      # downloads package:test and package:lints
 dart run bin/main.dart            # opens data/inventory.json
 ```
@@ -90,7 +90,7 @@ dart test test/fefo_test.dart
 
 ```bash
 dart run bin/dart_vs_java.dart                          # the 12 Dart features working
-java -cp out pharmacy.JavaWorkarounds                   # the 12 Java workarounds (in the Java folder)
+(cd ../java_code && java -cp out pharmacy.JavaWorkarounds)  # the 12 Java workarounds (run ../java_code/run.sh first to build out/)
 dart run compile_errors/null_safety_error.dart          # Dart refuses a null bug at compile time
 dart run compile_errors/missing_required_parameter.dart # Dart refuses a forgotten parameter
 ```
@@ -101,7 +101,7 @@ mistakes and only fails at run time.
 ## Java counterpart and benchmark
 
 ```bash
-java/run.sh          # compiles, then runs JavaChecks, JavaWorkarounds and the benchmark
+../java_code/run.sh  # compiles, then runs JavaChecks, JavaWorkarounds and the benchmark
 dart run bin/benchmark.dart                   # Dart (JIT)
 dart compile exe bin/benchmark.dart -o build/benchmark && build/benchmark   # Dart (AOT)
 ```
@@ -127,5 +127,5 @@ test/                     one test file per feature           (Member 3)
 tool/                     sample-data and big-CSV generators  (Member 1)
 data/inventory.json       sample data: 22 medicines, 812 transactions
 data/import_sample.csv    small CSV for the import demo
-java/                     Java counterpart, checks and benchmark (Member 3)
+../java_code/             Java counterpart, checks and benchmark (Member 3)
 ```
