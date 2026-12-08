@@ -36,6 +36,22 @@ sample data for another date, run `dart run tool/seed.dart --today 2026-12-08`.
 
 To build a native executable: `dart compile exe bin/main.dart -o build/pharmacy`.
 
+### GUI
+
+A simple graphical interface runs in your browser, served by a small local Dart server
+(no Flutter or extra packages needed):
+
+```bash
+dart run bin/gui.dart                         # opens http://localhost:8080/
+dart run bin/gui.dart --today 2026-12-02      # same demo date as the CLI
+```
+
+It accepts `--file`, `--today` and `--warn-days` like the CLI, plus `--port <n>` and
+`--no-open`. Tabs cover the inventory (click a row to see its batches; Dispense and
+Add batch buttons), alerts with write-off, reorder suggestions, substitute search,
+and adding medicines or importing a CSV. Changes are saved only when you click Save.
+Press Ctrl+C in the terminal to stop it.
+
 ### Menu
 
 ```
@@ -114,6 +130,7 @@ same seeded random generator. They must print the same checksum.
 ```
 bin/main.dart             CLI entry point                     (Member 3)
 bin/benchmark.dart        Dart side of the benchmark          (Member 3)
+bin/gui.dart              GUI entry point (local web server)  (Member 3)
 bin/dart_vs_java.dart     12 features Java lacks, demonstrated (Members 2 and 3)
 compile_errors/           2 files Dart refuses to compile, on purpose (Member 3)
 DART_VS_JAVA.md           Dart and Java code side by side     (Member 3)
@@ -123,6 +140,7 @@ lib/extensions/           DateTime, Iterable<Batch>, String extensions (Member 2
 lib/errors/               sealed PharmacyException hierarchy (Member 2)
 lib/services/             InventoryService, FEFO, storage, CSV import (Member 1)
 lib/cli/                  menu, console abstraction, colours (Member 3)
+lib/gui/                  GUI server (JSON API) and its HTML page (Member 3)
 test/                     one test file per feature           (Member 3)
 tool/                     sample-data and big-CSV generators  (Member 1)
 data/inventory.json       sample data: 22 medicines, 812 transactions

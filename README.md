@@ -16,7 +16,7 @@ reorders from sales history, and saves everything to a JSON file.
 ## Build and run
 
 ```bash
-cd pharmacy_tracker
+cd dart_code                       # from the repository root
 dart pub get                      # downloads package:test and package:lints
 dart run bin/main.dart            # opens data/inventory.json
 ```
@@ -35,6 +35,22 @@ the report, run `dart run bin/main.dart --today 2026-12-02`. To regenerate the
 sample data for another date, run `dart run tool/seed.dart --today 2026-12-08`.
 
 To build a native executable: `dart compile exe bin/main.dart -o build/pharmacy`.
+
+### GUI
+
+A simple graphical interface runs in your browser, served by a small local Dart server
+(no Flutter or extra packages needed):
+
+```bash
+dart run bin/gui.dart                         # opens http://localhost:8080/
+dart run bin/gui.dart --today 2026-12-02      # same demo date as the CLI
+```
+
+It accepts `--file`, `--today` and `--warn-days` like the CLI, plus `--port <n>` and
+`--no-open`. Tabs cover the inventory (click a row to see its batches; Dispense and
+Add batch buttons), alerts with write-off, reorder suggestions, substitute search,
+and adding medicines or importing a CSV. Changes are saved only when you click Save.
+Press Ctrl+C in the terminal to stop it.
 
 ### Menu
 
@@ -83,10 +99,25 @@ dart test test/fefo_test.dart
 | `isolate_import_test.dart` | CSV parsing on a background isolate |
 | `cli_test.dart` | the menu, driven by a scripted console |
 
+## What Dart can do that Java cannot
+
+`DART_VS_JAVA.md` sets the Dart code beside the Java code needed for the same job, for
+12 features. Two programs demonstrate them, numbered the same way:
+
+```bash
+dart run bin/dart_vs_java.dart                          # the 12 Dart features working
+(cd ../java_code && java -cp out pharmacy.JavaWorkarounds)  # the 12 Java workarounds (run ../java_code/run.sh first to build out/)
+dart run compile_errors/null_safety_error.dart          # Dart refuses a null bug at compile time
+dart run compile_errors/missing_required_parameter.dart # Dart refuses a forgotten parameter
+```
+
+The two `compile_errors` files fail to compile on purpose. Java compiles the same two
+mistakes and only fails at run time.
+
 ## Java counterpart and benchmark
 
 ```bash
-java/run.sh                                   # compiles, runs JavaChecks, then the benchmark
+../java_code/run.sh  # compiles, then runs JavaChecks, JavaWorkarounds and the benchmark
 dart run bin/benchmark.dart                   # Dart (JIT)
 dart compile exe bin/benchmark.dart -o build/benchmark && build/benchmark   # Dart (AOT)
 ```
@@ -99,15 +130,20 @@ same seeded random generator. They must print the same checksum.
 ```
 bin/main.dart             CLI entry point                     (Member 3)
 bin/benchmark.dart        Dart side of the benchmark          (Member 3)
+bin/gui.dart              GUI entry point (local web server)  (Member 3)
+bin/dart_vs_java.dart     12 features Java lacks, demonstrated (Members 2 and 3)
+compile_errors/           2 files Dart refuses to compile, on purpose (Member 3)
+DART_VS_JAVA.md           Dart and Java code side by side     (Member 3)
 lib/models/               Medicine, Batch, StockStatus, Transaction  (Member 2)
 lib/mixins/               Timestamped mixin                   (Member 2)
 lib/extensions/           DateTime, Iterable<Batch>, String extensions (Member 2)
 lib/errors/               sealed PharmacyException hierarchy (Member 2)
 lib/services/             InventoryService, FEFO, storage, CSV import (Member 1)
 lib/cli/                  menu, console abstraction, colours (Member 3)
+lib/gui/                  GUI server (JSON API) and its HTML page (Member 3)
 test/                     one test file per feature           (Member 3)
 tool/                     sample-data and big-CSV generators  (Member 1)
 data/inventory.json       sample data: 22 medicines, 812 transactions
 data/import_sample.csv    small CSV for the import demo
-java/                     Java counterpart, checks and benchmark (Member 3)
+../java_code/             Java counterpart, checks and benchmark (Member 3)
 ```
