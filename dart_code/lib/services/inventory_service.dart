@@ -140,6 +140,9 @@ class InventoryService {
   /// Receives a new batch and logs a restock transaction.
   Batch addBatch(String medicineId, Batch batch) {
     final m = require(medicineId);
+    if (batch.quantity <= 0) {
+      throw InvalidQuantityException(batch.quantity, 'a delivery must contain at least 1 unit');
+    }
     m.addBatch(batch);
     _transactions.add(Transaction(
       medicineId: m.id,

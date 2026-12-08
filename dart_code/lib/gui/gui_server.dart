@@ -107,6 +107,11 @@ class GuiServer {
         final expiry = tryParseDate(b['expiry'] as String?) ??
             (throw const FormatException(
                 'Expiry must be a date (YYYY-MM-DD).'));
+        if (expiry.isBefore(inventory.today)) {
+          throw FormatException(
+              'This batch already expired on ${expiry.isoDate}; '
+              'expired stock cannot be received.');
+        }
         final supplier = (b['supplier'] as String? ?? '').trim();
         final batch = inventory.addBatch(
           id,
@@ -188,7 +193,15 @@ class GuiServer {
             'ingredient': m.activeIngredient,
             'reorderLevel': m.reorderLevel,
             'usable': m.batches.usableQuantity(today),
-            'status': _status(inventory.statusOf(m)),
+            // Whether the medicine can be sold, judged on usable stock only.
+            // An expired lot still on the shelf is reported separately, so a
+            // fresh delivery shows as "In stock" even before the old lot is
+            // written off.
+            'status': _status(classify(m.batches.usableOn(today),
+                reorderLevel: m.reorderLevel,
+                today: today,
+                warningDays: inventory.warningDays)),
+            'expiredUnits': m.batches.expiredOn(today).totalQuantity,
             'batches': [
               for (final b in m.batches)
                 {
@@ -268,7 +281,8 @@ class GuiServer {
 
   static int _int(Map<String, Object?> b, String key) => switch (b[key]) {
         final int v => v,
-        final String s when int.tryParse(s.trim()) != null => int.parse(s.trim()),
+        final String s when int.tryParse(s.trim()) != null =>
+          int.parse(s.trim()),
         _ => throw FormatException('"$key" must be a whole number.'),
       };
 

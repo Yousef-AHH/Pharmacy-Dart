@@ -95,6 +95,8 @@ const guiPage = r'''<!DOCTYPE html>
   .pill { display: inline-flex; align-items: center; gap: 6px; padding: 4px 11px; border-radius: 8px;
           font-size: 13px; font-weight: 500; white-space: nowrap; }
   .pill svg { width: 14px; height: 14px; }
+  td.pills { white-space: normal; }
+  td.pills .pill { margin: 2px 6px 2px 0; }
   .pill.ok { background: var(--green-bg); color: var(--green); }
   .pill.warn { background: var(--amber-bg); color: var(--amber); }
   .pill.bad { background: var(--red-bg); color: var(--red); }
@@ -135,6 +137,8 @@ const guiPage = r'''<!DOCTYPE html>
   form.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 14px; }
   form.grid label { display: flex; flex-direction: column; gap: 6px; font-size: 13px; color: var(--muted); font-weight: 500; }
   form.grid .full { grid-column: 1 / -1; }
+  .hint { font-size: 12px; font-weight: 400; color: var(--muted); }
+  input::placeholder { color: #a5a39c; }
   .two { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
 
   dialog { border: 1px solid var(--line); border-radius: var(--radius); background: var(--panel); color: var(--text);
@@ -273,8 +277,8 @@ const guiPage = r'''<!DOCTYPE html>
         <div class="card-head"><div><div class="k">New product</div><div class="t">Add medicine</div></div></div>
         <div class="card-body">
           <form class="grid" id="medForm">
-            <label>Brand name<input name="brandName" required></label>
-            <label>Active ingredient<input name="activeIngredient" required></label>
+            <label>Brand name<input name="brandName" placeholder="Panadol" required></label>
+            <label>Active ingredient<input name="activeIngredient" placeholder="Paracetamol" required></label>
             <label>Strength<input name="strength" placeholder="500 mg"></label>
             <label>Form<select name="form" id="formSelect"></select></label>
             <label>Reorder level<input name="reorderLevel" type="number" min="0" value="10" required></label>
@@ -314,11 +318,15 @@ const guiPage = r'''<!DOCTYPE html>
 <dialog id="batchDlg">
   <form method="dialog" id="batchForm" class="grid">
     <h2 class="full" id="batchTitle"></h2>
-    <label>Lot<input name="lot" required></label>
-    <label>Expiry<input name="expiry" type="date" required></label>
-    <label>Quantity<input name="quantity" type="number" min="1" required></label>
-    <label>Cost price<input name="costPrice" type="number" min="0" step="0.01" required></label>
-    <label class="full">Supplier (optional)<input name="supplier"></label>
+    <label>Lot<input name="lot" placeholder="P-2405" required>
+      <span class="hint">Lot or batch number printed on the box, next to the expiry date.</span></label>
+    <label>Expiry<input name="expiry" type="date" required>
+      <span class="hint">Expiry date printed on the box.</span></label>
+    <label>Quantity<input name="quantity" type="number" min="1" placeholder="100" required>
+      <span class="hint">Units received (tablets, bottles…).</span></label>
+    <label>Cost price<input name="costPrice" type="number" min="0" step="0.01" placeholder="0.45" required>
+      <span class="hint">Price you paid per unit, in $.</span></label>
+    <label class="full">Supplier (optional)<input name="supplier" placeholder="Pharma Distributor Co."></label>
     <div class="row full">
       <button class="btn" value="cancel" formnovalidate>Cancel</button>
       <button class="btn primary" value="ok">Add batch</button>
@@ -348,6 +356,10 @@ const icon = (level) => `<svg viewBox="0 0 24 24" fill="none" stroke="currentCol
   stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${ICONS[level]}</svg>`;
 // Labels are written in sentence case to match the design.
 const nice = (label) => label.charAt(0) + label.slice(1).toLowerCase();
+// Extra red pill when expired units are still on the shelf (not sellable).
+const expiredPill = (m) => m.expiredUnits
+  ? `<span class="pill bad" title="Use Write off expired stock in Alerts">${icon('bad')}${num(m.expiredUnits)} expired to remove</span>`
+  : '';
 const pill = (s) => `<span class="pill ${s.level}">${icon(s.level)}${esc(nice(s.label))}</span>`;
 
 async function api(path, body) {
@@ -424,7 +436,7 @@ function renderInventory() {
   $('invBody').innerHTML = rows.map((m) => {
     const main = `<tr class="med" data-id="${esc(m.id)}">
       <td><b>${esc(m.name)}</b><div class="sub">${esc(m.id)}</div></td><td>${esc(m.ingredient)}</td>
-      <td class="num">${num(m.usable)}</td><td>${pill(m.status)}</td>
+      <td class="num">${num(m.usable)}</td><td class="pills">${pill(m.status)}${expiredPill(m)}</td>
       <td class="actions"><button class="btn small" data-act="dispense">Dispense</button><button
         class="btn small" data-act="batch">Add batch</button></td></tr>`;
     if (openRow !== m.id) return main;
@@ -435,7 +447,7 @@ function renderInventory() {
     return main + `<tr class="detail"><td colspan="5">${m.batches.length ? `<table>
       <tr><th>Lot</th><th>Expiry</th><th class="num">Qty</th><th class="num">Unit cost</th><th>Supplier</th></tr>
       ${batches}</table>` : '<span class="muted">No batches.</span>'}
-      <div class="sub" style="margin-top:6px">${esc(m.status.detail)} · reorder level ${m.reorderLevel}</div></td></tr>`;
+      <div class="sub" style="margin-top:6px">${esc(m.status.detail)} · reorder level ${m.reorderLevel}${m.expiredUnits ? ` · ${num(m.expiredUnits)} expired unit(s) still on the shelf: write them off in Alerts` : ''}</div></td></tr>`;
   }).join('') || '<tr><td colspan="5" class="empty">No medicines match.</td></tr>';
 }
 
